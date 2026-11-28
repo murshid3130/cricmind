@@ -1,0 +1,285 @@
+{
+  "coverage": {
+    "competition": "Pakistan Super League",
+    "matches": 357,
+    "source": "Cricsheet",
+    "license": "ODC-By",
+    "attribution": "Data: Cricsheet (ODC-By)"
+  },
+  "top_batters": [
+    {
+      "name": "Babar Azam",
+      "runs": 4380,
+      "balls_faced": 3377,
+      "dismissals": 93,
+      "matches": 109,
+      "average": 47.1,
+      "strike_rate": 129.7
+    },
+    {
+      "name": "Fakhar Zaman",
+      "runs": 3370,
+      "balls_faced": 2356,
+      "dismissals": 104,
+      "matches": 105,
+      "average": 32.4,
+      "strike_rate": 143.04
+    },
+    {
+      "name": "Mohammad Rizwan",
+      "runs": 2974,
+      "balls_faced": 2323,
+      "dismissals": 75,
+      "matches": 92,
+      "average": 39.65,
+      "strike_rate": 128.02
+    },
+    {
+      "name": "RR Rossouw",
+      "runs": 2609,
+      "balls_faced": 1790,
+      "dismissals": 79,
+      "matches": 97,
+      "average": 33.03,
+      "strike_rate": 145.75
+    },
+    {
+      "name": "Shoaib Malik",
+      "runs": 2350,
+      "balls_faced": 1834,
+      "dismissals": 70,
+      "matches": 87,
+      "average": 33.57,
+      "strike_rate": 128.14
+    },
+    {
+      "name": "Kamran Akmal",
+      "runs": 1942,
+      "balls_faced": 1420,
+      "dismissals": 71,
+      "matches": 73,
+      "average": 27.35,
+      "strike_rate": 136.76
+    },
+    {
+      "name": "Shan Masood",
+      "runs": 1870,
+      "balls_faced": 1398,
+      "dismissals": 63,
+      "matches": 66,
+      "average": 29.68,
+      "strike_rate": 133.76
+    },
+    {
+      "name": "Mohammad Hafeez",
+      "runs": 1672,
+      "balls_faced": 1356,
+      "dismissals": 62,
+      "matches": 73,
+      "average": 26.97,
+      "strike_rate": 123.3
+    },
+    {
+      "name": "C Munro",
+      "runs": 1633,
+      "balls_faced": 1090,
+      "dismissals": 49,
+      "matches": 54,
+      "average": 33.33,
+      "strike_rate": 149.82
+    },
+    {
+      "name": "Shadab Khan",
+      "runs": 1586,
+      "balls_faced": 1123,
+      "dismissals": 73,
+      "matches": 83,
+      "average": 21.73,
+      "strike_rate": 141.23
+    }
+  ],
+  "top_bowlers": [
+    {
+      "name": "Hasan Ali",
+      "wickets": 140,
+      "legal_balls": 2292,
+      "overs": "382.0",
+      "runs_conceded": 3151,
+      "matches": 100,
+      "economy": 8.25
+    },
+    {
+      "name": "Shaheen Shah Afridi",
+      "wickets": 138,
+      "legal_balls": 2088,
+      "overs": "348.0",
+      "runs_conceded": 2777,
+      "matches": 93,
+      "economy": 7.98
+    },
+    {
+      "name": "Shadab Khan",
+      "wickets": 122,
+      "legal_balls": 2190,
+      "overs": "365.0",
+      "runs_conceded": 2788,
+      "matches": 102,
+      "economy": 7.64
+    },
+    {
+      "name": "Wahab Riaz",
+      "wickets": 111,
+      "legal_balls": 1955,
+      "overs": "325.5",
+      "runs_conceded": 2539,
+      "matches": 86,
+      "economy": 7.79
+    },
+    {
+      "name": "Faheem Ashraf",
+      "wickets": 104,
+      "legal_balls": 1743,
+      "overs": "290.3",
+      "runs_conceded": 2542,
+      "matches": 92,
+      "economy": 8.75
+    },
+    {
+      "name": "Mohammad Amir",
+      "wickets": 97,
+      "legal_balls": 2049,
+      "overs": "341.3",
+      "runs_conceded": 2650,
+      "matches": 92,
+      "economy": 7.76
+    },
+    {
+      "name": "Haris Rauf",
+      "wickets": 95,
+      "legal_balls": 1717,
+      "overs": "286.1",
+      "runs_conceded": 2676,
+      "matches": 78,
+      "economy": 9.35
+    },
+    {
+      "name": "Imad Wasim",
+      "wickets": 89,
+      "legal_balls": 2156,
+      "overs": "359.2",
+      "runs_conceded": 2548,
+      "matches": 107,
+      "economy": 7.09
+    },
+    {
+      "name": "Abbas Afridi",
+      "wickets": 68,
+      "legal_balls": 928,
+      "overs": "154.4",
+      "runs_conceded": 1500,
+      "matches": 48,
+      "economy": 9.7
+    },
+    {
+      "name": "Usama Mir",
+      "wickets": 67,
+      "legal_balls": 1179,
+      "overs": "196.3",
+      "runs_conceded": 1625,
+      "matches": 56,
+      "economy": 8.27
+    }
+  ],
+  "recent_matches": [
+    {
+      "date": "2026-05-03",
+      "teams": [
+        "Hyderabad Kingsmen",
+        "Peshawar Zalmi"
+      ],
+      "venue": "Gaddafi Stadium, Lahore",
+      "winner": "Peshawar Zalmi"
+    },
+    {
+      "date": "2026-05-01",
+      "teams": [
+        "Hyderabad Kingsmen",
+        "Islamabad United"
+      ],
+      "venue": "Gaddafi Stadium, Lahore",
+      "winner": "Hyderabad Kingsmen"
+    },
+    {
+      "date": "2026-04-29",
+      "teams": [
+        "Multan Sultans",
+        "Hyderabad Kingsmen"
+      ],
+      "venue": "Gaddafi Stadium, Lahore",
+      "winner": "Hyderabad Kingsmen"
+    },
+    {
+      "date": "2026-04-28",
+      "teams": [
+        "Peshawar Zalmi",
+        "Islamabad United"
+      ],
+      "venue": "National Bank Cricket Arena, Karachi",
+      "winner": "Peshawar Zalmi"
+    },
+    {
+      "date": "2026-04-26",
+      "teams": [
+        "Hyderabad Kingsmen",
+        "Rawalpindiz"
+      ],
+      "venue": "National Bank Cricket Arena, Karachi",
+      "winner": "Hyderabad Kingsmen"
+    },
+    {
+      "date": "2026-04-26",
+      "teams": [
+        "Multan Sultans",
+        "Islamabad United"
+      ],
+      "venue": "National Bank Cricket Arena, Karachi",
+      "winner": "Islamabad United"
+    },
+    {
+      "date": "2026-04-25",
+      "teams": [
+        "Quetta Gladiators",
+        "Karachi Kings"
+      ],
+      "venue": "Gaddafi Stadium, Lahore",
+      "winner": "Karachi Kings"
+    },
+    {
+      "date": "2026-04-25",
+      "teams": [
+        "Peshawar Zalmi",
+        "Lahore Qalandars"
+      ],
+      "venue": "Gaddafi Stadium, Lahore",
+      "winner": "Lahore Qalandars"
+    },
+    {
+      "date": "2026-04-24",
+      "teams": [
+        "Hyderabad Kingsmen",
+        "Islamabad United"
+      ],
+      "venue": "National Bank Cricket Arena, Karachi",
+      "winner": "Islamabad United"
+    },
+    {
+      "date": "2026-04-23",
+      "teams": [
+        "Islamabad United",
+        "Rawalpindiz"
+      ],
+      "venue": "National Bank Cricket Arena, Karachi",
+      "winner": "Rawalpindiz"
+    }
+  ]
+}
