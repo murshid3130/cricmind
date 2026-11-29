@@ -7134,7 +7134,147 @@
      "wins_a": 10,
      "wins_b": 6
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "Babar Azam",
+       "runs": 1883
+      },
+      {
+       "name": "Fakhar Zaman",
+       "runs": 1822
+      },
+      {
+       "name": "Mohammad Rizwan",
+       "runs": 1264
+      },
+      {
+       "name": "Kamran Akmal",
+       "runs": 1115
+      },
+      {
+       "name": "JJ Roy",
+       "runs": 947
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Shaheen Shah Afridi",
+       "wickets": 60
+      },
+      {
+       "name": "Hasan Ali",
+       "wickets": 56
+      },
+      {
+       "name": "Mohammad Amir",
+       "wickets": 34
+      },
+      {
+       "name": "Mohammad Irfan",
+       "wickets": 30
+      },
+      {
+       "name": "Imad Wasim",
+       "wickets": 29
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "Babar Azam",
+       "runs": 1899
+      },
+      {
+       "name": "RR Rossouw",
+       "runs": 1550
+      },
+      {
+       "name": "Shoaib Malik",
+       "runs": 1426
+      },
+      {
+       "name": "Fakhar Zaman",
+       "runs": 1385
+      },
+      {
+       "name": "Mohammad Rizwan",
+       "runs": 1165
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Shadab Khan",
+       "wickets": 99
+      },
+      {
+       "name": "Usama Mir",
+       "wickets": 56
+      },
+      {
+       "name": "Imad Wasim",
+       "wickets": 52
+      },
+      {
+       "name": "Shahid Afridi",
+       "wickets": 41
+      },
+      {
+       "name": "Imran Tahir",
+       "wickets": 37
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "Imad Wasim",
+       "runs": 778
+      },
+      {
+       "name": "Faheem Ashraf",
+       "runs": 741
+      },
+      {
+       "name": "Khushdil Shah",
+       "runs": 734
+      },
+      {
+       "name": "Iftikhar Ahmed",
+       "runs": 669
+      },
+      {
+       "name": "Shoaib Malik",
+       "runs": 664
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Shaheen Shah Afridi",
+       "wickets": 68
+      },
+      {
+       "name": "Hasan Ali",
+       "wickets": 58
+      },
+      {
+       "name": "Wahab Riaz",
+       "wickets": 56
+      },
+      {
+       "name": "Mohammad Amir",
+       "wickets": 54
+      },
+      {
+       "name": "Haris Rauf",
+       "wickets": 52
+      }
+     ]
+    }
+   }
   },
   "t20i": {
    "label": "T20 internationals",
@@ -111393,7 +111533,147 @@
      "wins_a": 26,
      "wins_b": 6
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "S Mandhana",
+       "runs": 2530
+      },
+      {
+       "name": "Shafali Verma",
+       "runs": 2297
+      },
+      {
+       "name": "PR Stirling",
+       "runs": 2197
+      },
+      {
+       "name": "RG Sharma",
+       "runs": 2184
+      },
+      {
+       "name": "AC Jayangani",
+       "runs": 2161
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Pavandeep Singh",
+       "wickets": 72
+      },
+      {
+       "name": "TG Southee",
+       "wickets": 66
+      },
+      {
+       "name": "Arshdeep Singh",
+       "wickets": 63
+      },
+      {
+       "name": "T Putthawong",
+       "wickets": 62
+      },
+      {
+       "name": "IJR Zwilling",
+       "wickets": 59
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "Babar Azam",
+       "runs": 2383
+      },
+      {
+       "name": "H Kaur",
+       "runs": 2312
+      },
+      {
+       "name": "V Kohli",
+       "runs": 1953
+      },
+      {
+       "name": "SA Yadav",
+       "runs": 1917
+      },
+      {
+       "name": "JC Buttler",
+       "runs": 1881
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "AU Rashid",
+       "wickets": 133
+      },
+      {
+       "name": "IS Sodhi",
+       "wickets": 123
+      },
+      {
+       "name": "Shadab Khan",
+       "wickets": 107
+      },
+      {
+       "name": "A Zampa",
+       "wickets": 105
+      },
+      {
+       "name": "PWH de Silva",
+       "wickets": 103
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "HH Pandya",
+       "runs": 1308
+      },
+      {
+       "name": "DA Miller",
+       "runs": 1268
+      },
+      {
+       "name": "MD Shanaka",
+       "runs": 1087
+      },
+      {
+       "name": "MS Dhoni",
+       "runs": 996
+      },
+      {
+       "name": "H Kaur",
+       "runs": 992
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Mustafizur Rahman",
+       "wickets": 76
+      },
+      {
+       "name": "ML Schutt",
+       "wickets": 73
+      },
+      {
+       "name": "DB Sharma",
+       "wickets": 72
+      },
+      {
+       "name": "TG Southee",
+       "wickets": 71
+      },
+      {
+       "name": "S Ecclestone",
+       "wickets": 69
+      }
+     ]
+    }
+   }
   },
   "odi": {
    "label": "One-day internationals",
@@ -150188,7 +150468,147 @@
      "wins_a": 12,
      "wins_b": 31
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "RG Sharma",
+       "runs": 2520
+      },
+      {
+       "name": "TM Dilshan",
+       "runs": 2379
+      },
+      {
+       "name": "Tamim Iqbal",
+       "runs": 2342
+      },
+      {
+       "name": "MJ Guptill",
+       "runs": 2185
+      },
+      {
+       "name": "HM Amla",
+       "runs": 2182
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "B Lee",
+       "wickets": 86
+      },
+      {
+       "name": "SL Malinga",
+       "wickets": 79
+      },
+      {
+       "name": "JM Anderson",
+       "wickets": 70
+      },
+      {
+       "name": "MA Starc",
+       "wickets": 69
+      },
+      {
+       "name": "KMDN Kulasekara",
+       "wickets": 62
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "V Kohli",
+       "runs": 3401
+      },
+      {
+       "name": "RG Sharma",
+       "runs": 3094
+      },
+      {
+       "name": "KC Sangakkara",
+       "runs": 2679
+      },
+      {
+       "name": "Tamim Iqbal",
+       "runs": 2445
+      },
+      {
+       "name": "CH Gayle",
+       "runs": 2345
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "S Lamichhane",
+       "wickets": 55
+      },
+      {
+       "name": "MG Johnson",
+       "wickets": 55
+      },
+      {
+       "name": "Shakib Al Hasan",
+       "wickets": 53
+      },
+      {
+       "name": "JM Anderson",
+       "wickets": 53
+      },
+      {
+       "name": "KMDN Kulasekara",
+       "wickets": 47
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "V Kohli",
+       "runs": 10849
+      },
+      {
+       "name": "MS Dhoni",
+       "runs": 9760
+      },
+      {
+       "name": "KC Sangakkara",
+       "runs": 8145
+      },
+      {
+       "name": "AB de Villiers",
+       "runs": 7812
+      },
+      {
+       "name": "LRPL Taylor",
+       "runs": 6644
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Shahid Afridi",
+       "wickets": 227
+      },
+      {
+       "name": "AU Rashid",
+       "wickets": 219
+      },
+      {
+       "name": "SL Malinga",
+       "wickets": 213
+      },
+      {
+       "name": "RA Jadeja",
+       "wickets": 212
+      },
+      {
+       "name": "Shakib Al Hasan",
+       "wickets": 196
+      }
+     ]
+    }
+   }
   },
   "test": {
    "label": "Test matches",
@@ -168242,7 +168662,147 @@
      "wins_a": 2,
      "wins_b": 10
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "AN Cook",
+       "runs": 2127
+      },
+      {
+       "name": "DA Warner",
+       "runs": 2072
+      },
+      {
+       "name": "V Sehwag",
+       "runs": 1503
+      },
+      {
+       "name": "GC Smith",
+       "runs": 1495
+      },
+      {
+       "name": "FDM Karunaratne",
+       "runs": 1383
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "JM Anderson",
+       "wickets": 104
+      },
+      {
+       "name": "MA Starc",
+       "wickets": 85
+      },
+      {
+       "name": "SCJ Broad",
+       "wickets": 78
+      },
+      {
+       "name": "DW Steyn",
+       "wickets": 64
+      },
+      {
+       "name": "TG Southee",
+       "wickets": 62
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "AN Cook",
+       "runs": 2369
+      },
+      {
+       "name": "DA Warner",
+       "runs": 2230
+      },
+      {
+       "name": "V Sehwag",
+       "runs": 1629
+      },
+      {
+       "name": "GC Smith",
+       "runs": 1619
+      },
+      {
+       "name": "FDM Karunaratne",
+       "runs": 1507
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "JM Anderson",
+       "wickets": 81
+      },
+      {
+       "name": "SCJ Broad",
+       "wickets": 78
+      },
+      {
+       "name": "R Ashwin",
+       "wickets": 59
+      },
+      {
+       "name": "M Morkel",
+       "wickets": 53
+      },
+      {
+       "name": "K Rabada",
+       "wickets": 52
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "JE Root",
+       "runs": 12557
+      },
+      {
+       "name": "SPD Smith",
+       "runs": 9977
+      },
+      {
+       "name": "V Kohli",
+       "runs": 8612
+      },
+      {
+       "name": "KS Williamson",
+       "runs": 8167
+      },
+      {
+       "name": "AN Cook",
+       "runs": 7976
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "NM Lyon",
+       "wickets": 536
+      },
+      {
+       "name": "JM Anderson",
+       "wickets": 497
+      },
+      {
+       "name": "SCJ Broad",
+       "wickets": 448
+      },
+      {
+       "name": "R Ashwin",
+       "wickets": 444
+      },
+      {
+       "name": "HMRKB Herath",
+       "wickets": 352
+      }
+     ]
+    }
+   }
   },
   "ipl": {
    "label": "Indian Premier League",
@@ -180339,7 +180899,147 @@
      "wins_a": 7,
      "wins_b": 7
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "V Kohli",
+       "runs": 3487
+      },
+      {
+       "name": "S Dhawan",
+       "runs": 3415
+      },
+      {
+       "name": "DA Warner",
+       "runs": 3318
+      },
+      {
+       "name": "AM Rahane",
+       "runs": 2759
+      },
+      {
+       "name": "RG Sharma",
+       "runs": 2566
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "B Kumar",
+       "wickets": 97
+      },
+      {
+       "name": "DL Chahar",
+       "wickets": 72
+      },
+      {
+       "name": "TA Boult",
+       "wickets": 72
+      },
+      {
+       "name": "Sandeep Sharma",
+       "wickets": 64
+      },
+      {
+       "name": "Mohammed Siraj",
+       "wickets": 60
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "V Kohli",
+       "runs": 4286
+      },
+      {
+       "name": "RG Sharma",
+       "runs": 3238
+      },
+      {
+       "name": "SK Raina",
+       "runs": 3077
+      },
+      {
+       "name": "SA Yadav",
+       "runs": 2730
+      },
+      {
+       "name": "SV Samson",
+       "runs": 2710
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "YS Chahal",
+       "wickets": 149
+      },
+      {
+       "name": "RA Jadeja",
+       "wickets": 144
+      },
+      {
+       "name": "PP Chawla",
+       "wickets": 132
+      },
+      {
+       "name": "A Mishra",
+       "wickets": 126
+      },
+      {
+       "name": "Rashid Khan",
+       "wickets": 121
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "MS Dhoni",
+       "runs": 3468
+      },
+      {
+       "name": "KA Pollard",
+       "runs": 2032
+      },
+      {
+       "name": "RA Jadeja",
+       "runs": 1922
+      },
+      {
+       "name": "KD Karthik",
+       "runs": 1904
+      },
+      {
+       "name": "AB de Villiers",
+       "runs": 1868
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "B Kumar",
+       "wickets": 118
+      },
+      {
+       "name": "DJ Bravo",
+       "wickets": 115
+      },
+      {
+       "name": "SL Malinga",
+       "wickets": 108
+      },
+      {
+       "name": "JJ Bumrah",
+       "wickets": 102
+      },
+      {
+       "name": "SP Narine",
+       "wickets": 84
+      }
+     ]
+    }
+   }
   },
   "bbl": {
    "label": "Big Bash League",
@@ -188495,7 +189195,147 @@
      "wins_a": 4,
      "wins_b": 15
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "CA Lynn",
+       "runs": 1644
+      },
+      {
+       "name": "AJ Finch",
+       "runs": 1461
+      },
+      {
+       "name": "AD Hales",
+       "runs": 1430
+      },
+      {
+       "name": "JR Philippe",
+       "runs": 1429
+      },
+      {
+       "name": "DJM Short",
+       "runs": 1406
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "JP Behrendorff",
+       "wickets": 84
+      },
+      {
+       "name": "JM Bird",
+       "wickets": 57
+      },
+      {
+       "name": "SA Abbott",
+       "wickets": 54
+      },
+      {
+       "name": "MG Neser",
+       "wickets": 50
+      },
+      {
+       "name": "RP Meredith",
+       "wickets": 45
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "MC Henriques",
+       "runs": 2302
+      },
+      {
+       "name": "GJ Maxwell",
+       "runs": 2017
+      },
+      {
+       "name": "CA Lynn",
+       "runs": 1937
+      },
+      {
+       "name": "BR McDermott",
+       "runs": 1709
+      },
+      {
+       "name": "JW Wells",
+       "runs": 1546
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "CJ Boyce",
+       "wickets": 81
+      },
+      {
+       "name": "A Zampa",
+       "wickets": 74
+      },
+      {
+       "name": "Fawad Ahmed",
+       "wickets": 72
+      },
+      {
+       "name": "Rashid Khan",
+       "wickets": 66
+      },
+      {
+       "name": "SA Abbott",
+       "wickets": 65
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "JW Wells",
+       "runs": 1121
+      },
+      {
+       "name": "JC Silk",
+       "runs": 1117
+      },
+      {
+       "name": "DT Christian",
+       "runs": 1037
+      },
+      {
+       "name": "BCJ Cutting",
+       "runs": 964
+      },
+      {
+       "name": "AJ Turner",
+       "runs": 906
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "KW Richardson",
+       "wickets": 83
+      },
+      {
+       "name": "AJ Tye",
+       "wickets": 81
+      },
+      {
+       "name": "PM Siddle",
+       "wickets": 68
+      },
+      {
+       "name": "SA Abbott",
+       "wickets": 66
+      },
+      {
+       "name": "BJ Dwarshuis",
+       "wickets": 65
+      }
+     ]
+    }
+   }
   },
   "bpl": {
    "label": "Bangladesh Premier League",
@@ -196796,7 +197636,147 @@
      "wins_a": 3,
      "wins_b": 2
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "Tamim Iqbal",
+       "runs": 1808
+      },
+      {
+       "name": "Liton Das",
+       "runs": 1608
+      },
+      {
+       "name": "Anamul Haque",
+       "runs": 1132
+      },
+      {
+       "name": "Mohammad Naim",
+       "runs": 1015
+      },
+      {
+       "name": "Rony Talukdar",
+       "runs": 993
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Shakib Al Hasan",
+       "wickets": 52
+      },
+      {
+       "name": "Mahedi Hasan",
+       "wickets": 42
+      },
+      {
+       "name": "Mashrafe Mortaza",
+       "wickets": 40
+      },
+      {
+       "name": "Taskin Ahmed",
+       "wickets": 37
+      },
+      {
+       "name": "Rubel Hossain",
+       "wickets": 35
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "Mushfiqur Rahim",
+       "runs": 2152
+      },
+      {
+       "name": "Mahmudullah",
+       "runs": 1634
+      },
+      {
+       "name": "Tamim Iqbal",
+       "runs": 1602
+      },
+      {
+       "name": "Mohammad Mithun",
+       "runs": 1579
+      },
+      {
+       "name": "Shakib Al Hasan",
+       "runs": 1305
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Arafat Sunny",
+       "wickets": 53
+      },
+      {
+       "name": "Shakib Al Hasan",
+       "wickets": 50
+      },
+      {
+       "name": "Nazmul Islam",
+       "wickets": 44
+      },
+      {
+       "name": "Shahid Afridi",
+       "wickets": 42
+      },
+      {
+       "name": "Mehedi Hasan Miraz",
+       "wickets": 41
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "Mushfiqur Rahim",
+       "runs": 925
+      },
+      {
+       "name": "NLTC Perera",
+       "runs": 775
+      },
+      {
+       "name": "Mahmudullah",
+       "runs": 757
+      },
+      {
+       "name": "Ariful Haque",
+       "runs": 694
+      },
+      {
+       "name": "Mosaddek Hossain",
+       "runs": 635
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Mustafizur Rahman",
+       "wickets": 67
+      },
+      {
+       "name": "Taskin Ahmed",
+       "wickets": 56
+      },
+      {
+       "name": "Rubel Hossain",
+       "wickets": 50
+      },
+      {
+       "name": "Mohammad Saifuddin",
+       "wickets": 50
+      },
+      {
+       "name": "NLTC Perera",
+       "wickets": 40
+      }
+     ]
+    }
+   }
   },
   "cpl": {
    "label": "Caribbean Premier League",
@@ -203881,7 +204861,147 @@
      "wins_a": 3,
      "wins_b": 2
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "J Charles",
+       "runs": 2339
+      },
+      {
+       "name": "ADS Fletcher",
+       "runs": 2102
+      },
+      {
+       "name": "E Lewis",
+       "runs": 1745
+      },
+      {
+       "name": "C Munro",
+       "runs": 1503
+      },
+      {
+       "name": "LMP Simmons",
+       "runs": 1298
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "JO Holder",
+       "wickets": 55
+      },
+      {
+       "name": "CJ Green",
+       "wickets": 46
+      },
+      {
+       "name": "SS Cottrell",
+       "wickets": 44
+      },
+      {
+       "name": "AS Joseph",
+       "wickets": 37
+      },
+      {
+       "name": "K Pierre",
+       "wickets": 37
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "SO Hetmyer",
+       "runs": 1703
+      },
+      {
+       "name": "N Pooran",
+       "runs": 1618
+      },
+      {
+       "name": "KA Pollard",
+       "runs": 1477
+      },
+      {
+       "name": "SD Hope",
+       "runs": 1385
+      },
+      {
+       "name": "C Munro",
+       "runs": 1312
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "Imran Tahir",
+       "wickets": 95
+      },
+      {
+       "name": "SP Narine",
+       "wickets": 72
+      },
+      {
+       "name": "T Shamsi",
+       "wickets": 50
+      },
+      {
+       "name": "G Motie",
+       "wickets": 45
+      },
+      {
+       "name": "DJ Bravo",
+       "wickets": 43
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "KA Pollard",
+       "runs": 1742
+      },
+      {
+       "name": "AD Russell",
+       "runs": 1315
+      },
+      {
+       "name": "N Pooran",
+       "runs": 836
+      },
+      {
+       "name": "R Powell",
+       "runs": 816
+      },
+      {
+       "name": "FA Allen",
+       "runs": 732
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "DJ Bravo",
+       "wickets": 73
+      },
+      {
+       "name": "K Santokie",
+       "wickets": 51
+      },
+      {
+       "name": "AD Russell",
+       "wickets": 48
+      },
+      {
+       "name": "JO Holder",
+       "wickets": 45
+      },
+      {
+       "name": "RR Emrit",
+       "wickets": 43
+      }
+     ]
+    }
+   }
   },
   "wbbl": {
    "label": "Women's Big Bash League",
@@ -208635,7 +209755,147 @@
      "wins_a": 6,
      "wins_b": 5
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "BL Mooney",
+       "runs": 2333
+      },
+      {
+       "name": "L Lee",
+       "runs": 1726
+      },
+      {
+       "name": "EA Perry",
+       "runs": 1679
+      },
+      {
+       "name": "GM Harris",
+       "runs": 1619
+      },
+      {
+       "name": "EJ Villani",
+       "runs": 1583
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "M Kapp",
+       "wickets": 72
+      },
+      {
+       "name": "ML Schutt",
+       "wickets": 60
+      },
+      {
+       "name": "KJ Garth",
+       "wickets": 52
+      },
+      {
+       "name": "SFM Devine",
+       "wickets": 50
+      },
+      {
+       "name": "M Strano",
+       "wickets": 44
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "BL Mooney",
+       "runs": 2236
+      },
+      {
+       "name": "EA Perry",
+       "runs": 2208
+      },
+      {
+       "name": "SFM Devine",
+       "runs": 2024
+      },
+      {
+       "name": "A Gardner",
+       "runs": 1691
+      },
+      {
+       "name": "M du Preez",
+       "runs": 1585
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "A King",
+       "wickets": 85
+      },
+      {
+       "name": "A Wellington",
+       "wickets": 79
+      },
+      {
+       "name": "JL Jonassen",
+       "wickets": 67
+      },
+      {
+       "name": "NJ Carey",
+       "wickets": 62
+      },
+      {
+       "name": "H Graham",
+       "wickets": 61
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "EA Perry",
+       "runs": 849
+      },
+      {
+       "name": "BE Patterson",
+       "runs": 792
+      },
+      {
+       "name": "L Harris",
+       "runs": 692
+      },
+      {
+       "name": "M Penna",
+       "runs": 687
+      },
+      {
+       "name": "BL Mooney",
+       "runs": 651
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "H Graham",
+       "wickets": 82
+      },
+      {
+       "name": "JL Jonassen",
+       "wickets": 65
+      },
+      {
+       "name": "SJ Coyte",
+       "wickets": 59
+      },
+      {
+       "name": "A Wellington",
+       "wickets": 58
+      },
+      {
+       "name": "M Strano",
+       "wickets": 57
+      }
+     ]
+    }
+   }
   },
   "t20blast": {
    "label": "T20 Blast",
@@ -222972,7 +224232,147 @@
      "wins_a": 14,
      "wins_b": 8
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "JM Vince",
+       "runs": 2879
+      },
+      {
+       "name": "DJ Bell-Drummond",
+       "runs": 2807
+      },
+      {
+       "name": "JM Clarke",
+       "runs": 2643
+      },
+      {
+       "name": "A Lyth",
+       "runs": 2480
+      },
+      {
+       "name": "AD Hales",
+       "runs": 2290
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "DA Payne",
+       "wickets": 86
+      },
+      {
+       "name": "DJ Willey",
+       "wickets": 79
+      },
+      {
+       "name": "CP Wood",
+       "wickets": 77
+      },
+      {
+       "name": "C Overton",
+       "wickets": 74
+      },
+      {
+       "name": "BW Sanderson",
+       "wickets": 71
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "WL Madsen",
+       "runs": 2979
+      },
+      {
+       "name": "SR Hain",
+       "runs": 2248
+      },
+      {
+       "name": "LJ Evans",
+       "runs": 2225
+      },
+      {
+       "name": "JM Vince",
+       "runs": 2185
+      },
+      {
+       "name": "RS Bopara",
+       "runs": 2171
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "DR Briggs",
+       "wickets": 151
+      },
+      {
+       "name": "BAC Howell",
+       "wickets": 128
+      },
+      {
+       "name": "NA Sowter",
+       "wickets": 113
+      },
+      {
+       "name": "MW Parkinson",
+       "wickets": 106
+      },
+      {
+       "name": "MS Crane",
+       "wickets": 105
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "RA Whiteley",
+       "runs": 1521
+      },
+      {
+       "name": "OB Cox",
+       "runs": 1189
+      },
+      {
+       "name": "JMR Taylor",
+       "runs": 1136
+      },
+      {
+       "name": "JA Leaning",
+       "runs": 1135
+      },
+      {
+       "name": "RS Bopara",
+       "runs": 1116
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "TS Mills",
+       "wickets": 97
+      },
+      {
+       "name": "CP Wood",
+       "wickets": 86
+      },
+      {
+       "name": "DA Payne",
+       "wickets": 80
+      },
+      {
+       "name": "PR Brown",
+       "wickets": 77
+      },
+      {
+       "name": "JT Ball",
+       "wickets": 75
+      }
+     ]
+    }
+   }
   },
   "hundred": {
    "label": "The Hundred",
@@ -230330,7 +231730,147 @@
      "wins_a": 3,
      "wins_b": 2
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "PD Salt",
+       "runs": 903
+      },
+      {
+       "name": "WG Jacks",
+       "runs": 846
+      },
+      {
+       "name": "JM Vince",
+       "runs": 654
+      },
+      {
+       "name": "BM Duckett",
+       "runs": 640
+      },
+      {
+       "name": "BF Smith",
+       "runs": 637
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "M Kapp",
+       "wickets": 36
+      },
+      {
+       "name": "C Overton",
+       "wickets": 31
+      },
+      {
+       "name": "KL Cross",
+       "wickets": 31
+      },
+      {
+       "name": "DJ Willey",
+       "wickets": 30
+      },
+      {
+       "name": "AF Milne",
+       "wickets": 21
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "HC Brook",
+       "runs": 704
+      },
+      {
+       "name": "P Litchfield",
+       "runs": 680
+      },
+      {
+       "name": "LS Livingstone",
+       "runs": 672
+      },
+      {
+       "name": "NR Sciver-Brunt",
+       "runs": 666
+      },
+      {
+       "name": "JC Buttler",
+       "runs": 656
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "AU Rashid",
+       "wickets": 42
+      },
+      {
+       "name": "Rashid Khan",
+       "wickets": 30
+      },
+      {
+       "name": "BAC Howell",
+       "wickets": 28
+      },
+      {
+       "name": "A Wellington",
+       "wickets": 28
+      },
+      {
+       "name": "S Ecclestone",
+       "wickets": 26
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "TK Curran",
+       "runs": 369
+      },
+      {
+       "name": "HC Brook",
+       "runs": 319
+      },
+      {
+       "name": "J Overton",
+       "runs": 313
+      },
+      {
+       "name": "M Kapp",
+       "runs": 296
+      },
+      {
+       "name": "L Wolvaardt",
+       "runs": 271
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "SM Curran",
+       "wickets": 29
+      },
+      {
+       "name": "TS Mills",
+       "wickets": 27
+      },
+      {
+       "name": "TK Curran",
+       "wickets": 24
+      },
+      {
+       "name": "HK Matthews",
+       "wickets": 24
+      },
+      {
+       "name": "LK Bell",
+       "wickets": 24
+      }
+     ]
+    }
+   }
   },
   "sa20": {
    "label": "SA20",
@@ -233925,7 +235465,147 @@
      "wins_a": 3,
      "wins_b": 3
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "RD Rickelton",
+       "runs": 756
+      },
+      {
+       "name": "HE van der Dussen",
+       "runs": 676
+      },
+      {
+       "name": "F du Plessis",
+       "runs": 648
+      },
+      {
+       "name": "Q de Kock",
+       "runs": 539
+      },
+      {
+       "name": "WG Jacks",
+       "runs": 477
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "M Jansen",
+       "wickets": 31
+      },
+      {
+       "name": "BC Fortuin",
+       "wickets": 29
+      },
+      {
+       "name": "K Rabada",
+       "wickets": 21
+      },
+      {
+       "name": "E Bosch",
+       "wickets": 17
+      },
+      {
+       "name": "LB Williams",
+       "wickets": 17
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "AK Markram",
+       "runs": 775
+      },
+      {
+       "name": "H Klaasen",
+       "runs": 683
+      },
+      {
+       "name": "D Brevis",
+       "runs": 609
+      },
+      {
+       "name": "DA Miller",
+       "runs": 551
+      },
+      {
+       "name": "RD Rickelton",
+       "runs": 495
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "KA Maharaj",
+       "wickets": 33
+      },
+      {
+       "name": "Noor Ahmad",
+       "wickets": 25
+      },
+      {
+       "name": "S Muthusamy",
+       "wickets": 24
+      },
+      {
+       "name": "Rashid Khan",
+       "wickets": 23
+      },
+      {
+       "name": "LA Dawson",
+       "wickets": 21
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "T Stubbs",
+       "runs": 521
+      },
+      {
+       "name": "H Klaasen",
+       "runs": 446
+      },
+      {
+       "name": "M Jansen",
+       "runs": 345
+      },
+      {
+       "name": "DA Miller",
+       "runs": 339
+      },
+      {
+       "name": "AK Markram",
+       "runs": 305
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "OEG Baartman",
+       "wickets": 30
+      },
+      {
+       "name": "M Jansen",
+       "wickets": 24
+      },
+      {
+       "name": "GC Viljoen",
+       "wickets": 16
+      },
+      {
+       "name": "A Nortje",
+       "wickets": 16
+      },
+      {
+       "name": "RJ Gleeson",
+       "wickets": 16
+      }
+     ]
+    }
+   }
   },
   "wpl": {
    "label": "Women's Premier League",
@@ -236330,7 +238010,147 @@
      "wins_a": 2,
      "wins_b": 3
     }
-   ]
+   ],
+   "phases": {
+    "powerplay": {
+     "top_runs": [
+      {
+       "name": "Shafali Verma",
+       "runs": 766
+      },
+      {
+       "name": "MM Lanning",
+       "runs": 649
+      },
+      {
+       "name": "S Mandhana",
+       "runs": 586
+      },
+      {
+       "name": "HK Matthews",
+       "runs": 520
+      },
+      {
+       "name": "YH Bhatia",
+       "runs": 383
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "M Kapp",
+       "wickets": 28
+      },
+      {
+       "name": "HK Matthews",
+       "wickets": 19
+      },
+      {
+       "name": "S Ismail",
+       "wickets": 15
+      },
+      {
+       "name": "NR Sciver-Brunt",
+       "wickets": 14
+      },
+      {
+       "name": "S Pandey",
+       "wickets": 13
+      }
+     ]
+    },
+    "middle": {
+     "top_runs": [
+      {
+       "name": "NR Sciver-Brunt",
+       "runs": 857
+      },
+      {
+       "name": "H Kaur",
+       "runs": 756
+      },
+      {
+       "name": "A Gardner",
+       "runs": 538
+      },
+      {
+       "name": "EA Perry",
+       "runs": 532
+      },
+      {
+       "name": "MM Lanning",
+       "runs": 522
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "AC Kerr",
+       "wickets": 34
+      },
+      {
+       "name": "S Ecclestone",
+       "wickets": 18
+      },
+      {
+       "name": "HK Matthews",
+       "wickets": 14
+      },
+      {
+       "name": "RS Gayakwad",
+       "wickets": 14
+      },
+      {
+       "name": "S Asha",
+       "wickets": 14
+      }
+     ]
+    },
+    "death": {
+     "top_runs": [
+      {
+       "name": "H Kaur",
+       "runs": 399
+      },
+      {
+       "name": "RM Ghosh",
+       "runs": 377
+      },
+      {
+       "name": "JI Rodrigues",
+       "runs": 245
+      },
+      {
+       "name": "G Wareham",
+       "runs": 242
+      },
+      {
+       "name": "EA Perry",
+       "runs": 228
+      }
+     ],
+     "top_wickets": [
+      {
+       "name": "AC Kerr",
+       "wickets": 20
+      },
+      {
+       "name": "S Ecclestone",
+       "wickets": 19
+      },
+      {
+       "name": "JL Jonassen",
+       "wickets": 18
+      },
+      {
+       "name": "DB Sharma",
+       "wickets": 17
+      },
+      {
+       "name": "SR Patil",
+       "wickets": 17
+      }
+     ]
+    }
+   }
   }
  },
  "all_recent_matches": [
