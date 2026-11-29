@@ -7027,7 +7027,114 @@
       "count": 2
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Peshawar Zalmi",
+     "team_b": "Quetta Gladiators",
+     "matches": 28,
+     "wins_a": 15,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Islamabad United",
+     "team_b": "Peshawar Zalmi",
+     "matches": 27,
+     "wins_a": 13,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Islamabad United",
+     "team_b": "Karachi Kings",
+     "matches": 25,
+     "wins_a": 19,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Karachi Kings",
+     "team_b": "Peshawar Zalmi",
+     "matches": 24,
+     "wins_a": 8,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Karachi Kings",
+     "team_b": "Lahore Qalandars",
+     "matches": 24,
+     "wins_a": 16,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Lahore Qalandars",
+     "team_b": "Quetta Gladiators",
+     "matches": 23,
+     "wins_a": 12,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Islamabad United",
+     "team_b": "Lahore Qalandars",
+     "matches": 23,
+     "wins_a": 11,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Lahore Qalandars",
+     "team_b": "Peshawar Zalmi",
+     "matches": 23,
+     "wins_a": 10,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Islamabad United",
+     "team_b": "Quetta Gladiators",
+     "matches": 23,
+     "wins_a": 11,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Karachi Kings",
+     "team_b": "Quetta Gladiators",
+     "matches": 22,
+     "wins_a": 9,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Lahore Qalandars",
+     "team_b": "Multan Sultans",
+     "matches": 22,
+     "wins_a": 11,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Islamabad United",
+     "team_b": "Multan Sultans",
+     "matches": 20,
+     "wins_a": 11,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Multan Sultans",
+     "team_b": "Peshawar Zalmi",
+     "matches": 19,
+     "wins_a": 11,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Karachi Kings",
+     "team_b": "Multan Sultans",
+     "matches": 17,
+     "wins_a": 7,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Multan Sultans",
+     "team_b": "Quetta Gladiators",
+     "matches": 16,
+     "wins_a": 10,
+     "wins_b": 6
+    }
+   ]
   },
   "t20i": {
    "label": "T20 internationals",
@@ -111074,7 +111181,219 @@
       "count": 5
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "England",
+     "team_b": "India",
+     "matches": 68,
+     "wins_a": 39,
+     "wins_b": 28
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "India",
+     "matches": 68,
+     "wins_a": 34,
+     "wins_b": 29
+    },
+    {
+     "team_a": "England",
+     "team_b": "West Indies",
+     "matches": 65,
+     "wins_a": 41,
+     "wins_b": 23
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "England",
+     "matches": 63,
+     "wins_a": 33,
+     "wins_b": 26
+    },
+    {
+     "team_a": "England",
+     "team_b": "New Zealand",
+     "matches": 60,
+     "wins_a": 42,
+     "wins_b": 14
+    },
+    {
+     "team_a": "India",
+     "team_b": "South Africa",
+     "matches": 60,
+     "wins_a": 31,
+     "wins_b": 25
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "Pakistan",
+     "matches": 59,
+     "wins_a": 31,
+     "wins_b": 26
+    },
+    {
+     "team_a": "India",
+     "team_b": "Sri Lanka",
+     "matches": 56,
+     "wins_a": 41,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "Sri Lanka",
+     "matches": 54,
+     "wins_a": 30,
+     "wins_b": 23
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "New Zealand",
+     "matches": 52,
+     "wins_a": 37,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "South Africa",
+     "matches": 50,
+     "wins_a": 26,
+     "wins_b": 24
+    },
+    {
+     "team_a": "India",
+     "team_b": "West Indies",
+     "matches": 49,
+     "wins_a": 33,
+     "wins_b": 14
+    },
+    {
+     "team_a": "England",
+     "team_b": "South Africa",
+     "matches": 49,
+     "wins_a": 30,
+     "wins_b": 17
+    },
+    {
+     "team_a": "South Africa",
+     "team_b": "West Indies",
+     "matches": 49,
+     "wins_a": 24,
+     "wins_b": 24
+    },
+    {
+     "team_a": "England",
+     "team_b": "Pakistan",
+     "matches": 49,
+     "wins_a": 37,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "Pakistan",
+     "matches": 48,
+     "wins_a": 29,
+     "wins_b": 15
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "South Africa",
+     "matches": 45,
+     "wins_a": 24,
+     "wins_b": 20
+    },
+    {
+     "team_a": "India",
+     "team_b": "New Zealand",
+     "matches": 44,
+     "wins_a": 22,
+     "wins_b": 19
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "West Indies",
+     "matches": 43,
+     "wins_a": 30,
+     "wins_b": 13
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "Sri Lanka",
+     "matches": 43,
+     "wins_a": 27,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "Pakistan",
+     "matches": 41,
+     "wins_a": 10,
+     "wins_b": 31
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "West Indies",
+     "matches": 41,
+     "wins_a": 20,
+     "wins_b": 16
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "West Indies",
+     "matches": 39,
+     "wins_a": 22,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "Sri Lanka",
+     "matches": 38,
+     "wins_a": 12,
+     "wins_b": 26
+    },
+    {
+     "team_a": "Sri Lanka",
+     "team_b": "West Indies",
+     "matches": 38,
+     "wins_a": 16,
+     "wins_b": 21
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "India",
+     "matches": 37,
+     "wins_a": 4,
+     "wins_b": 33
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "South Africa",
+     "matches": 37,
+     "wins_a": 26,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "Sri Lanka",
+     "matches": 35,
+     "wins_a": 23,
+     "wins_b": 11
+    },
+    {
+     "team_a": "South Africa",
+     "team_b": "Sri Lanka",
+     "matches": 34,
+     "wins_a": 22,
+     "wins_b": 11
+    },
+    {
+     "team_a": "India",
+     "team_b": "Pakistan",
+     "matches": 33,
+     "wins_a": 26,
+     "wins_b": 6
+    }
+   ]
   },
   "odi": {
    "label": "One-day internationals",
@@ -149657,7 +149976,219 @@
       "count": 9
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Australia",
+     "team_b": "England",
+     "matches": 119,
+     "wins_a": 74,
+     "wins_b": 42
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "India",
+     "matches": 109,
+     "wins_a": 63,
+     "wins_b": 39
+    },
+    {
+     "team_a": "India",
+     "team_b": "Sri Lanka",
+     "matches": 105,
+     "wins_a": 71,
+     "wins_b": 28
+    },
+    {
+     "team_a": "England",
+     "team_b": "India",
+     "matches": 92,
+     "wins_a": 37,
+     "wins_b": 52
+    },
+    {
+     "team_a": "India",
+     "team_b": "New Zealand",
+     "matches": 78,
+     "wins_a": 42,
+     "wins_b": 31
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "South Africa",
+     "matches": 76,
+     "wins_a": 29,
+     "wins_b": 45
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "Sri Lanka",
+     "matches": 75,
+     "wins_a": 44,
+     "wins_b": 28
+    },
+    {
+     "team_a": "India",
+     "team_b": "West Indies",
+     "matches": 74,
+     "wins_a": 50,
+     "wins_b": 20
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "New Zealand",
+     "matches": 74,
+     "wins_a": 54,
+     "wins_b": 16
+    },
+    {
+     "team_a": "India",
+     "team_b": "South Africa",
+     "matches": 74,
+     "wins_a": 40,
+     "wins_b": 32
+    },
+    {
+     "team_a": "England",
+     "team_b": "Sri Lanka",
+     "matches": 71,
+     "wins_a": 36,
+     "wins_b": 30
+    },
+    {
+     "team_a": "England",
+     "team_b": "New Zealand",
+     "matches": 70,
+     "wins_a": 38,
+     "wins_b": 29
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "South Africa",
+     "matches": 69,
+     "wins_a": 32,
+     "wins_b": 36
+    },
+    {
+     "team_a": "England",
+     "team_b": "South Africa",
+     "matches": 69,
+     "wins_a": 38,
+     "wins_b": 25
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "Sri Lanka",
+     "matches": 64,
+     "wins_a": 40,
+     "wins_b": 22
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "Pakistan",
+     "matches": 63,
+     "wins_a": 41,
+     "wins_b": 18
+    },
+    {
+     "team_a": "South Africa",
+     "team_b": "Sri Lanka",
+     "matches": 61,
+     "wins_a": 38,
+     "wins_b": 19
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "Sri Lanka",
+     "matches": 61,
+     "wins_a": 31,
+     "wins_b": 22
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "Zimbabwe",
+     "matches": 60,
+     "wins_a": 44,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "West Indies",
+     "matches": 58,
+     "wins_a": 46,
+     "wins_b": 8
+    },
+    {
+     "team_a": "England",
+     "team_b": "Pakistan",
+     "matches": 57,
+     "wins_a": 40,
+     "wins_b": 12
+    },
+    {
+     "team_a": "England",
+     "team_b": "West Indies",
+     "matches": 57,
+     "wins_a": 39,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "Pakistan",
+     "matches": 56,
+     "wins_a": 44,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "West Indies",
+     "matches": 55,
+     "wins_a": 31,
+     "wins_b": 23
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "Sri Lanka",
+     "matches": 54,
+     "wins_a": 14,
+     "wins_b": 37
+    },
+    {
+     "team_a": "South Africa",
+     "team_b": "West Indies",
+     "matches": 53,
+     "wins_a": 34,
+     "wins_b": 12
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "South Africa",
+     "matches": 51,
+     "wins_a": 21,
+     "wins_b": 28
+    },
+    {
+     "team_a": "India",
+     "team_b": "Pakistan",
+     "matches": 50,
+     "wins_a": 31,
+     "wins_b": 18
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "West Indies",
+     "matches": 49,
+     "wins_a": 24,
+     "wins_b": 23
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "New Zealand",
+     "matches": 46,
+     "wins_a": 12,
+     "wins_b": 31
+    }
+   ]
   },
   "test": {
    "label": "Test matches",
@@ -167499,7 +168030,219 @@
       "count": 17
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Australia",
+     "team_b": "England",
+     "matches": 73,
+     "wins_a": 36,
+     "wins_b": 21
+    },
+    {
+     "team_a": "England",
+     "team_b": "India",
+     "matches": 55,
+     "wins_a": 19,
+     "wins_b": 24
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "India",
+     "matches": 51,
+     "wins_a": 17,
+     "wins_b": 20
+    },
+    {
+     "team_a": "England",
+     "team_b": "West Indies",
+     "matches": 35,
+     "wins_a": 18,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "South Africa",
+     "matches": 34,
+     "wins_a": 17,
+     "wins_b": 14
+    },
+    {
+     "team_a": "England",
+     "team_b": "Pakistan",
+     "matches": 34,
+     "wins_a": 17,
+     "wins_b": 12
+    },
+    {
+     "team_a": "England",
+     "team_b": "South Africa",
+     "matches": 33,
+     "wins_a": 15,
+     "wins_b": 11
+    },
+    {
+     "team_a": "India",
+     "team_b": "South Africa",
+     "matches": 33,
+     "wins_a": 15,
+     "wins_b": 13
+    },
+    {
+     "team_a": "England",
+     "team_b": "New Zealand",
+     "matches": 30,
+     "wins_a": 14,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "Sri Lanka",
+     "matches": 30,
+     "wins_a": 10,
+     "wins_b": 10
+    },
+    {
+     "team_a": "England",
+     "team_b": "Sri Lanka",
+     "matches": 25,
+     "wins_a": 12,
+     "wins_b": 6
+    },
+    {
+     "team_a": "India",
+     "team_b": "West Indies",
+     "matches": 24,
+     "wins_a": 15,
+     "wins_b": 0
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "Sri Lanka",
+     "matches": 24,
+     "wins_a": 1,
+     "wins_b": 17
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "South Africa",
+     "matches": 24,
+     "wins_a": 6,
+     "wins_b": 14
+    },
+    {
+     "team_a": "India",
+     "team_b": "New Zealand",
+     "matches": 23,
+     "wins_a": 8,
+     "wins_b": 7
+    },
+    {
+     "team_a": "India",
+     "team_b": "Sri Lanka",
+     "matches": 23,
+     "wins_a": 14,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "West Indies",
+     "matches": 23,
+     "wins_a": 17,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "Pakistan",
+     "matches": 21,
+     "wins_a": 14,
+     "wins_b": 4
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "South Africa",
+     "matches": 21,
+     "wins_a": 4,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "West Indies",
+     "matches": 20,
+     "wins_a": 5,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "New Zealand",
+     "matches": 20,
+     "wins_a": 17,
+     "wins_b": 1
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "Sri Lanka",
+     "matches": 19,
+     "wins_a": 11,
+     "wins_b": 7
+    },
+    {
+     "team_a": "South Africa",
+     "team_b": "Sri Lanka",
+     "matches": 18,
+     "wins_a": 10,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Australia",
+     "team_b": "Sri Lanka",
+     "matches": 18,
+     "wins_a": 12,
+     "wins_b": 4
+    },
+    {
+     "team_a": "South Africa",
+     "team_b": "West Indies",
+     "matches": 18,
+     "wins_a": 13,
+     "wins_b": 1
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "Pakistan",
+     "matches": 17,
+     "wins_a": 8,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Pakistan",
+     "team_b": "West Indies",
+     "matches": 16,
+     "wins_a": 9,
+     "wins_b": 6
+    },
+    {
+     "team_a": "New Zealand",
+     "team_b": "West Indies",
+     "matches": 16,
+     "wins_a": 11,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Sri Lanka",
+     "team_b": "West Indies",
+     "matches": 16,
+     "wins_a": 6,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Bangladesh",
+     "team_b": "New Zealand",
+     "matches": 15,
+     "wins_a": 2,
+     "wins_b": 10
+    }
+   ]
   },
   "ipl": {
    "label": "Indian Premier League",
@@ -179384,7 +180127,219 @@
       "count": 3
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Mumbai Indians",
+     "matches": 41,
+     "wins_a": 20,
+     "wins_b": 21
+    },
+    {
+     "team_a": "Kolkata Knight Riders",
+     "team_b": "Mumbai Indians",
+     "matches": 37,
+     "wins_a": 12,
+     "wins_b": 25
+    },
+    {
+     "team_a": "Mumbai Indians",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 32,
+     "wins_a": 18,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Kolkata Knight Riders",
+     "team_b": "Sunrisers Hyderabad",
+     "matches": 32,
+     "wins_a": 20,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Kolkata Knight Riders",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 32,
+     "wins_a": 18,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Kolkata Knight Riders",
+     "matches": 32,
+     "wins_a": 21,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Rajasthan Royals",
+     "matches": 32,
+     "wins_a": 16,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Mumbai Indians",
+     "team_b": "Rajasthan Royals",
+     "matches": 32,
+     "wins_a": 16,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Kolkata Knight Riders",
+     "team_b": "Rajasthan Royals",
+     "matches": 31,
+     "wins_a": 17,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 30,
+     "wins_a": 20,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Rajasthan Royals",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 29,
+     "wins_a": 12,
+     "wins_b": 15
+    },
+    {
+     "team_a": "Kings XI Punjab",
+     "team_b": "Kolkata Knight Riders",
+     "matches": 27,
+     "wins_a": 9,
+     "wins_b": 18
+    },
+    {
+     "team_a": "Kings XI Punjab",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 26,
+     "wins_a": 14,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Mumbai Indians",
+     "team_b": "Sunrisers Hyderabad",
+     "matches": 26,
+     "wins_a": 14,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Kings XI Punjab",
+     "team_b": "Mumbai Indians",
+     "matches": 26,
+     "wins_a": 11,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Rajasthan Royals",
+     "team_b": "Sunrisers Hyderabad",
+     "matches": 24,
+     "wins_a": 10,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Sunrisers Hyderabad",
+     "matches": 24,
+     "wins_a": 15,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Kings XI Punjab",
+     "matches": 23,
+     "wins_a": 14,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Royal Challengers Bangalore",
+     "team_b": "Sunrisers Hyderabad",
+     "matches": 22,
+     "wins_a": 10,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Delhi Daredevils",
+     "team_b": "Kings XI Punjab",
+     "matches": 22,
+     "wins_a": 9,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Delhi Daredevils",
+     "team_b": "Mumbai Indians",
+     "matches": 22,
+     "wins_a": 11,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Delhi Daredevils",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 21,
+     "wins_a": 6,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Delhi Daredevils",
+     "team_b": "Kolkata Knight Riders",
+     "matches": 21,
+     "wins_a": 8,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Kings XI Punjab",
+     "team_b": "Rajasthan Royals",
+     "matches": 21,
+     "wins_a": 8,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Delhi Daredevils",
+     "team_b": "Rajasthan Royals",
+     "matches": 18,
+     "wins_a": 7,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Delhi Daredevils",
+     "matches": 18,
+     "wins_a": 12,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Kings XI Punjab",
+     "team_b": "Sunrisers Hyderabad",
+     "matches": 16,
+     "wins_a": 5,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Delhi Capitals",
+     "team_b": "Mumbai Indians",
+     "matches": 16,
+     "wins_a": 6,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Chennai Super Kings",
+     "team_b": "Delhi Capitals",
+     "matches": 15,
+     "wins_a": 9,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Delhi Capitals",
+     "team_b": "Kolkata Knight Riders",
+     "matches": 15,
+     "wins_a": 7,
+     "wins_b": 7
+    }
+   ]
   },
   "bbl": {
    "label": "Big Bash League",
@@ -187342,7 +188297,205 @@
       "count": 3
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Perth Scorchers",
+     "team_b": "Sydney Sixers",
+     "matches": 32,
+     "wins_a": 19,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Sydney Sixers",
+     "team_b": "Sydney Thunder",
+     "matches": 29,
+     "wins_a": 19,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Melbourne Stars",
+     "matches": 29,
+     "wins_a": 11,
+     "wins_b": 18
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Perth Scorchers",
+     "matches": 28,
+     "wins_a": 11,
+     "wins_b": 17
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Hobart Hurricanes",
+     "matches": 25,
+     "wins_a": 13,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Sydney Sixers",
+     "matches": 25,
+     "wins_a": 7,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Perth Scorchers",
+     "matches": 25,
+     "wins_a": 9,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Sydney Thunder",
+     "matches": 25,
+     "wins_a": 13,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Melbourne Stars",
+     "team_b": "Sydney Sixers",
+     "matches": 25,
+     "wins_a": 8,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Melbourne Stars",
+     "matches": 24,
+     "wins_a": 9,
+     "wins_b": 15
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Sydney Thunder",
+     "matches": 24,
+     "wins_a": 15,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Perth Scorchers",
+     "matches": 24,
+     "wins_a": 6,
+     "wins_b": 17
+    },
+    {
+     "team_a": "Melbourne Stars",
+     "team_b": "Perth Scorchers",
+     "matches": 24,
+     "wins_a": 7,
+     "wins_b": 16
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Sydney Sixers",
+     "matches": 23,
+     "wins_a": 11,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Hobart Hurricanes",
+     "matches": 23,
+     "wins_a": 9,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Melbourne Renegades",
+     "matches": 23,
+     "wins_a": 14,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Melbourne Renegades",
+     "matches": 23,
+     "wins_a": 8,
+     "wins_b": 15
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Brisbane Heat",
+     "matches": 22,
+     "wins_a": 10,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Sydney Sixers",
+     "matches": 22,
+     "wins_a": 8,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Melbourne Stars",
+     "team_b": "Sydney Thunder",
+     "matches": 22,
+     "wins_a": 11,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Sydney Thunder",
+     "matches": 22,
+     "wins_a": 14,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Perth Scorchers",
+     "matches": 22,
+     "wins_a": 8,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Melbourne Stars",
+     "matches": 21,
+     "wins_a": 9,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Melbourne Renegades",
+     "matches": 21,
+     "wins_a": 13,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Melbourne Stars",
+     "matches": 21,
+     "wins_a": 13,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Perth Scorchers",
+     "team_b": "Sydney Thunder",
+     "matches": 20,
+     "wins_a": 9,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Sydney Thunder",
+     "matches": 19,
+     "wins_a": 10,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Sydney Sixers",
+     "matches": 19,
+     "wins_a": 4,
+     "wins_b": 15
+    }
+   ]
   },
   "bpl": {
    "label": "Bangladesh Premier League",
@@ -195431,7 +196584,219 @@
       "count": 3
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Comilla Victorians",
+     "team_b": "Rangpur Riders",
+     "matches": 16,
+     "wins_a": 9,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Comilla Victorians",
+     "team_b": "Dhaka Dynamites",
+     "matches": 10,
+     "wins_a": 6,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Dhaka Dynamites",
+     "team_b": "Rangpur Riders",
+     "matches": 10,
+     "wins_a": 5,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Chattogram Challengers",
+     "team_b": "Khulna Tigers",
+     "matches": 9,
+     "wins_a": 5,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Comilla Victorians",
+     "team_b": "Fortune Barishal",
+     "matches": 9,
+     "wins_a": 4,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Chittagong Vikings",
+     "team_b": "Dhaka Dynamites",
+     "matches": 8,
+     "wins_a": 2,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Fortune Barishal",
+     "team_b": "Khulna Tigers",
+     "matches": 8,
+     "wins_a": 6,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Fortune Barishal",
+     "team_b": "Rangpur Riders",
+     "matches": 8,
+     "wins_a": 4,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Khulna Titans",
+     "team_b": "Rangpur Riders",
+     "matches": 7,
+     "wins_a": 1,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Chittagong Vikings",
+     "team_b": "Comilla Victorians",
+     "matches": 7,
+     "wins_a": 3,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Khulna Titans",
+     "team_b": "Rajshahi Kings",
+     "matches": 7,
+     "wins_a": 4,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Chittagong Vikings",
+     "team_b": "Rangpur Riders",
+     "matches": 7,
+     "wins_a": 3,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Dhaka Dynamites",
+     "team_b": "Rajshahi Kings",
+     "matches": 7,
+     "wins_a": 4,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Chittagong Vikings",
+     "team_b": "Rajshahi Kings",
+     "matches": 7,
+     "wins_a": 3,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Dhaka Dynamites",
+     "team_b": "Khulna Titans",
+     "matches": 7,
+     "wins_a": 5,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Chattogram Challengers",
+     "team_b": "Fortune Barishal",
+     "matches": 7,
+     "wins_a": 2,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Chattogram Challengers",
+     "team_b": "Comilla Victorians",
+     "matches": 7,
+     "wins_a": 0,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Khulna Tigers",
+     "team_b": "Rangpur Riders",
+     "matches": 7,
+     "wins_a": 4,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Comilla Victorians",
+     "team_b": "Rajshahi Kings",
+     "matches": 6,
+     "wins_a": 4,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Chittagong Vikings",
+     "team_b": "Khulna Titans",
+     "matches": 6,
+     "wins_a": 2,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Comilla Victorians",
+     "team_b": "Khulna Tigers",
+     "matches": 6,
+     "wins_a": 5,
+     "wins_b": 1
+    },
+    {
+     "team_a": "Fortune Barishal",
+     "team_b": "Sylhet Strikers",
+     "matches": 6,
+     "wins_a": 4,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Comilla Victorians",
+     "team_b": "Sylhet Strikers",
+     "matches": 6,
+     "wins_a": 4,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Rangpur Riders",
+     "team_b": "Sylhet Strikers",
+     "matches": 6,
+     "wins_a": 5,
+     "wins_b": 1
+    },
+    {
+     "team_a": "Khulna Tigers",
+     "team_b": "Sylhet Strikers",
+     "matches": 6,
+     "wins_a": 1,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Rajshahi Kings",
+     "team_b": "Rangpur Riders",
+     "matches": 5,
+     "wins_a": 3,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Barisal Bulls",
+     "team_b": "Dhaka Dynamites",
+     "matches": 5,
+     "wins_a": 3,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Barisal Bulls",
+     "team_b": "Comilla Victorians",
+     "matches": 5,
+     "wins_a": 1,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Comilla Victorians",
+     "team_b": "Khulna Titans",
+     "matches": 5,
+     "wins_a": 3,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Barisal Bulls",
+     "team_b": "Rangpur Riders",
+     "matches": 5,
+     "wins_a": 3,
+     "wins_b": 2
+    }
+   ]
   },
   "cpl": {
    "label": "Caribbean Premier League",
@@ -202304,7 +203669,219 @@
       "count": 2
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Guyana Amazon Warriors",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 28,
+     "wins_a": 13,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Guyana Amazon Warriors",
+     "team_b": "Jamaica Tallawahs",
+     "matches": 27,
+     "wins_a": 17,
+     "wins_b": 10
+    },
+    {
+     "team_a": "St Kitts and Nevis Patriots",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 24,
+     "wins_a": 5,
+     "wins_b": 17
+    },
+    {
+     "team_a": "Guyana Amazon Warriors",
+     "team_b": "St Kitts and Nevis Patriots",
+     "matches": 22,
+     "wins_a": 15,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Jamaica Tallawahs",
+     "team_b": "St Kitts and Nevis Patriots",
+     "matches": 19,
+     "wins_a": 10,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Jamaica Tallawahs",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 18,
+     "wins_a": 6,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Barbados Tridents",
+     "team_b": "Guyana Amazon Warriors",
+     "matches": 18,
+     "wins_a": 6,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Barbados Tridents",
+     "team_b": "Jamaica Tallawahs",
+     "matches": 16,
+     "wins_a": 7,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Guyana Amazon Warriors",
+     "team_b": "St Lucia Kings",
+     "matches": 15,
+     "wins_a": 9,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Barbados Tridents",
+     "team_b": "St Kitts and Nevis Patriots",
+     "matches": 13,
+     "wins_a": 4,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Barbados Tridents",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 13,
+     "wins_a": 4,
+     "wins_b": 9
+    },
+    {
+     "team_a": "St Lucia Kings",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 13,
+     "wins_a": 7,
+     "wins_b": 6
+    },
+    {
+     "team_a": "St Kitts and Nevis Patriots",
+     "team_b": "St Lucia Kings",
+     "matches": 12,
+     "wins_a": 4,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Barbados Royals",
+     "team_b": "Guyana Amazon Warriors",
+     "matches": 12,
+     "wins_a": 4,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Guyana Amazon Warriors",
+     "team_b": "St Lucia Zouks",
+     "matches": 11,
+     "wins_a": 6,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Barbados Royals",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 11,
+     "wins_a": 4,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Barbados Tridents",
+     "team_b": "St Lucia Zouks",
+     "matches": 10,
+     "wins_a": 7,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Jamaica Tallawahs",
+     "team_b": "St Lucia Zouks",
+     "matches": 10,
+     "wins_a": 4,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Barbados Royals",
+     "team_b": "St Kitts and Nevis Patriots",
+     "matches": 10,
+     "wins_a": 6,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Barbados Royals",
+     "team_b": "St Lucia Kings",
+     "matches": 9,
+     "wins_a": 4,
+     "wins_b": 5
+    },
+    {
+     "team_a": "St Kitts and Nevis Patriots",
+     "team_b": "St Lucia Zouks",
+     "matches": 8,
+     "wins_a": 3,
+     "wins_b": 5
+    },
+    {
+     "team_a": "St Lucia Zouks",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 8,
+     "wins_a": 1,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Antigua and Barbuda Falcons",
+     "team_b": "Guyana Amazon Warriors",
+     "matches": 7,
+     "wins_a": 3,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Jamaica Tallawahs",
+     "team_b": "St Lucia Kings",
+     "matches": 7,
+     "wins_a": 6,
+     "wins_b": 1
+    },
+    {
+     "team_a": "Antigua and Barbuda Falcons",
+     "team_b": "Trinbago Knight Riders",
+     "matches": 7,
+     "wins_a": 5,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Guyana Amazon Warriors",
+     "team_b": "Trinidad & Tobago Red Steel",
+     "matches": 7,
+     "wins_a": 3,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Jamaica Tallawahs",
+     "team_b": "Trinidad & Tobago Red Steel",
+     "matches": 7,
+     "wins_a": 4,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Barbados Royals",
+     "team_b": "Jamaica Tallawahs",
+     "matches": 6,
+     "wins_a": 3,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Barbados Tridents",
+     "team_b": "Trinidad & Tobago Red Steel",
+     "matches": 6,
+     "wins_a": 3,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Antigua and Barbuda Falcons",
+     "team_b": "St Kitts and Nevis Patriots",
+     "matches": 5,
+     "wins_a": 3,
+     "wins_b": 2
+    }
+   ]
   },
   "wbbl": {
    "label": "Women's Big Bash League",
@@ -206860,7 +208437,205 @@
       "count": 3
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Brisbane Heat",
+     "matches": 25,
+     "wins_a": 11,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Sydney Thunder",
+     "matches": 24,
+     "wins_a": 11,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Melbourne Stars",
+     "team_b": "Perth Scorchers",
+     "matches": 23,
+     "wins_a": 10,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Perth Scorchers",
+     "matches": 23,
+     "wins_a": 13,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Melbourne Renegades",
+     "matches": 22,
+     "wins_a": 10,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Sydney Sixers",
+     "matches": 21,
+     "wins_a": 2,
+     "wins_b": 19
+    },
+    {
+     "team_a": "Melbourne Stars",
+     "team_b": "Sydney Sixers",
+     "matches": 21,
+     "wins_a": 10,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Sydney Sixers",
+     "matches": 21,
+     "wins_a": 9,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Hobart Hurricanes",
+     "matches": 21,
+     "wins_a": 15,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Perth Scorchers",
+     "team_b": "Sydney Thunder",
+     "matches": 21,
+     "wins_a": 14,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Melbourne Stars",
+     "matches": 20,
+     "wins_a": 11,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Perth Scorchers",
+     "matches": 20,
+     "wins_a": 6,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Perth Scorchers",
+     "matches": 20,
+     "wins_a": 10,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Sydney Sixers",
+     "matches": 20,
+     "wins_a": 7,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Melbourne Stars",
+     "matches": 19,
+     "wins_a": 12,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Sydney Sixers",
+     "team_b": "Sydney Thunder",
+     "matches": 19,
+     "wins_a": 12,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Melbourne Stars",
+     "matches": 19,
+     "wins_a": 9,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Perth Scorchers",
+     "team_b": "Sydney Sixers",
+     "matches": 19,
+     "wins_a": 10,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Melbourne Renegades",
+     "team_b": "Sydney Thunder",
+     "matches": 18,
+     "wins_a": 9,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Melbourne Stars",
+     "matches": 18,
+     "wins_a": 9,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Melbourne Stars",
+     "team_b": "Sydney Thunder",
+     "matches": 18,
+     "wins_a": 3,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Melbourne Renegades",
+     "matches": 18,
+     "wins_a": 10,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Sydney Thunder",
+     "matches": 18,
+     "wins_a": 9,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Melbourne Renegades",
+     "matches": 18,
+     "wins_a": 9,
+     "wins_b": 9
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Hobart Hurricanes",
+     "matches": 18,
+     "wins_a": 11,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Brisbane Heat",
+     "team_b": "Sydney Sixers",
+     "matches": 17,
+     "wins_a": 10,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Hobart Hurricanes",
+     "team_b": "Perth Scorchers",
+     "matches": 17,
+     "wins_a": 6,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Adelaide Strikers",
+     "team_b": "Sydney Thunder",
+     "matches": 14,
+     "wins_a": 6,
+     "wins_b": 5
+    }
+   ]
   },
   "t20blast": {
    "label": "T20 Blast",
@@ -220985,7 +222760,219 @@
       "count": 4
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Essex",
+     "team_b": "Hampshire",
+     "matches": 28,
+     "wins_a": 11,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Kent",
+     "team_b": "Surrey",
+     "matches": 27,
+     "wins_a": 12,
+     "wins_b": 14
+    },
+    {
+     "team_a": "Durham",
+     "team_b": "Lancashire",
+     "matches": 26,
+     "wins_a": 8,
+     "wins_b": 17
+    },
+    {
+     "team_a": "Hampshire",
+     "team_b": "Somerset",
+     "matches": 26,
+     "wins_a": 7,
+     "wins_b": 19
+    },
+    {
+     "team_a": "Derbyshire",
+     "team_b": "Yorkshire",
+     "matches": 25,
+     "wins_a": 13,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Essex",
+     "team_b": "Kent",
+     "matches": 25,
+     "wins_a": 12,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Middlesex",
+     "team_b": "Surrey",
+     "matches": 25,
+     "wins_a": 7,
+     "wins_b": 18
+    },
+    {
+     "team_a": "Durham",
+     "team_b": "Leicestershire",
+     "matches": 25,
+     "wins_a": 13,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Durham",
+     "team_b": "Yorkshire",
+     "matches": 25,
+     "wins_a": 11,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Essex",
+     "team_b": "Middlesex",
+     "matches": 25,
+     "wins_a": 14,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Derbyshire",
+     "team_b": "Leicestershire",
+     "matches": 25,
+     "wins_a": 16,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Leicestershire",
+     "team_b": "Nottinghamshire",
+     "matches": 25,
+     "wins_a": 9,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Hampshire",
+     "team_b": "Middlesex",
+     "matches": 24,
+     "wins_a": 14,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Derbyshire",
+     "team_b": "Nottinghamshire",
+     "matches": 24,
+     "wins_a": 4,
+     "wins_b": 19
+    },
+    {
+     "team_a": "Kent",
+     "team_b": "Sussex",
+     "matches": 24,
+     "wins_a": 10,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Glamorgan",
+     "team_b": "Gloucestershire",
+     "matches": 24,
+     "wins_a": 10,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Surrey",
+     "team_b": "Sussex",
+     "matches": 24,
+     "wins_a": 14,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Gloucestershire",
+     "team_b": "Somerset",
+     "matches": 24,
+     "wins_a": 12,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Durham",
+     "team_b": "Northamptonshire",
+     "matches": 23,
+     "wins_a": 10,
+     "wins_b": 11
+    },
+    {
+     "team_a": "Somerset",
+     "team_b": "Surrey",
+     "matches": 23,
+     "wins_a": 11,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Hampshire",
+     "team_b": "Sussex",
+     "matches": 23,
+     "wins_a": 13,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Lancashire",
+     "team_b": "Yorkshire",
+     "matches": 23,
+     "wins_a": 13,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Glamorgan",
+     "team_b": "Somerset",
+     "matches": 23,
+     "wins_a": 9,
+     "wins_b": 13
+    },
+    {
+     "team_a": "Derbyshire",
+     "team_b": "Lancashire",
+     "matches": 23,
+     "wins_a": 5,
+     "wins_b": 17
+    },
+    {
+     "team_a": "Gloucestershire",
+     "team_b": "Sussex",
+     "matches": 23,
+     "wins_a": 10,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Durham",
+     "team_b": "Nottinghamshire",
+     "matches": 23,
+     "wins_a": 7,
+     "wins_b": 15
+    },
+    {
+     "team_a": "Kent",
+     "team_b": "Somerset",
+     "matches": 23,
+     "wins_a": 15,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Northamptonshire",
+     "team_b": "Worcestershire",
+     "matches": 23,
+     "wins_a": 13,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Gloucestershire",
+     "team_b": "Middlesex",
+     "matches": 22,
+     "wins_a": 15,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Gloucestershire",
+     "team_b": "Kent",
+     "matches": 22,
+     "wins_a": 14,
+     "wins_b": 8
+    }
+   ]
   },
   "hundred": {
    "label": "The Hundred",
@@ -228138,7 +230125,212 @@
       "count": 1
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Southern Brave",
+     "team_b": "Welsh Fire",
+     "matches": 23,
+     "wins_a": 15,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Birmingham Phoenix",
+     "team_b": "Trent Rockets",
+     "matches": 21,
+     "wins_a": 10,
+     "wins_b": 11
+    },
+    {
+     "team_a": "London Spirit",
+     "team_b": "Oval Invincibles",
+     "matches": 18,
+     "wins_a": 5,
+     "wins_b": 12
+    },
+    {
+     "team_a": "Manchester Originals",
+     "team_b": "Northern Superchargers",
+     "matches": 17,
+     "wins_a": 9,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Southern Brave",
+     "team_b": "Trent Rockets",
+     "matches": 14,
+     "wins_a": 9,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Birmingham Phoenix",
+     "team_b": "Southern Brave",
+     "matches": 13,
+     "wins_a": 2,
+     "wins_b": 10
+    },
+    {
+     "team_a": "Oval Invincibles",
+     "team_b": "Southern Brave",
+     "matches": 13,
+     "wins_a": 7,
+     "wins_b": 6
+    },
+    {
+     "team_a": "London Spirit",
+     "team_b": "Welsh Fire",
+     "matches": 13,
+     "wins_a": 8,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Birmingham Phoenix",
+     "team_b": "London Spirit",
+     "matches": 12,
+     "wins_a": 5,
+     "wins_b": 7
+    },
+    {
+     "team_a": "London Spirit",
+     "team_b": "Trent Rockets",
+     "matches": 12,
+     "wins_a": 3,
+     "wins_b": 9
+    },
+    {
+     "team_a": "London Spirit",
+     "team_b": "Southern Brave",
+     "matches": 12,
+     "wins_a": 3,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Trent Rockets",
+     "team_b": "Welsh Fire",
+     "matches": 12,
+     "wins_a": 9,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Northern Superchargers",
+     "team_b": "Southern Brave",
+     "matches": 12,
+     "wins_a": 6,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Birmingham Phoenix",
+     "team_b": "Welsh Fire",
+     "matches": 12,
+     "wins_a": 7,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Manchester Originals",
+     "team_b": "Oval Invincibles",
+     "matches": 11,
+     "wins_a": 2,
+     "wins_b": 9
+    },
+    {
+     "team_a": "London Spirit",
+     "team_b": "Northern Superchargers",
+     "matches": 11,
+     "wins_a": 4,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Birmingham Phoenix",
+     "team_b": "Oval Invincibles",
+     "matches": 11,
+     "wins_a": 4,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Manchester Originals",
+     "team_b": "Southern Brave",
+     "matches": 11,
+     "wins_a": 4,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Manchester Originals",
+     "team_b": "Trent Rockets",
+     "matches": 11,
+     "wins_a": 4,
+     "wins_b": 7
+    },
+    {
+     "team_a": "Northern Superchargers",
+     "team_b": "Welsh Fire",
+     "matches": 10,
+     "wins_a": 5,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Birmingham Phoenix",
+     "team_b": "Manchester Originals",
+     "matches": 10,
+     "wins_a": 4,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Northern Superchargers",
+     "team_b": "Trent Rockets",
+     "matches": 10,
+     "wins_a": 4,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Northern Superchargers",
+     "team_b": "Oval Invincibles",
+     "matches": 10,
+     "wins_a": 7,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Oval Invincibles",
+     "team_b": "Trent Rockets",
+     "matches": 10,
+     "wins_a": 7,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Birmingham Phoenix",
+     "team_b": "Northern Superchargers",
+     "matches": 10,
+     "wins_a": 4,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Manchester Originals",
+     "team_b": "Welsh Fire",
+     "matches": 9,
+     "wins_a": 4,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Oval Invincibles",
+     "team_b": "Welsh Fire",
+     "matches": 9,
+     "wins_a": 6,
+     "wins_b": 2
+    },
+    {
+     "team_a": "London Spirit",
+     "team_b": "Manchester Originals",
+     "matches": 9,
+     "wins_a": 5,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Manchester Super Giants",
+     "team_b": "Sunrisers Leeds",
+     "matches": 5,
+     "wins_a": 3,
+     "wins_b": 2
+    }
+   ]
   },
   "sa20": {
    "label": "SA20",
@@ -231626,7 +233818,114 @@
       "count": 1
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Pretoria Capitals",
+     "team_b": "Sunrisers Eastern Cape",
+     "matches": 11,
+     "wins_a": 5,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Joburg Super Kings",
+     "team_b": "Paarl Royals",
+     "matches": 10,
+     "wins_a": 3,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Paarl Royals",
+     "team_b": "Sunrisers Eastern Cape",
+     "matches": 10,
+     "wins_a": 3,
+     "wins_b": 7
+    },
+    {
+     "team_a": "MI Cape Town",
+     "team_b": "Paarl Royals",
+     "matches": 9,
+     "wins_a": 5,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Durban's Super Giants",
+     "team_b": "Joburg Super Kings",
+     "matches": 9,
+     "wins_a": 3,
+     "wins_b": 5
+    },
+    {
+     "team_a": "MI Cape Town",
+     "team_b": "Sunrisers Eastern Cape",
+     "matches": 9,
+     "wins_a": 4,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Paarl Royals",
+     "team_b": "Pretoria Capitals",
+     "matches": 9,
+     "wins_a": 6,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Durban's Super Giants",
+     "team_b": "Sunrisers Eastern Cape",
+     "matches": 9,
+     "wins_a": 2,
+     "wins_b": 6
+    },
+    {
+     "team_a": "Durban's Super Giants",
+     "team_b": "MI Cape Town",
+     "matches": 8,
+     "wins_a": 5,
+     "wins_b": 1
+    },
+    {
+     "team_a": "Joburg Super Kings",
+     "team_b": "MI Cape Town",
+     "matches": 8,
+     "wins_a": 3,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Durban's Super Giants",
+     "team_b": "Paarl Royals",
+     "matches": 8,
+     "wins_a": 4,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Joburg Super Kings",
+     "team_b": "Pretoria Capitals",
+     "matches": 8,
+     "wins_a": 3,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Joburg Super Kings",
+     "team_b": "Sunrisers Eastern Cape",
+     "matches": 8,
+     "wins_a": 3,
+     "wins_b": 5
+    },
+    {
+     "team_a": "MI Cape Town",
+     "team_b": "Pretoria Capitals",
+     "matches": 8,
+     "wins_a": 3,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Durban's Super Giants",
+     "team_b": "Pretoria Capitals",
+     "matches": 6,
+     "wins_a": 3,
+     "wins_b": 3
+    }
+   ]
   },
   "wpl": {
    "label": "Women's Premier League",
@@ -233966,7 +236265,374 @@
       "count": 1
      }
     ]
-   }
+   },
+   "head_to_head": [
+    {
+     "team_a": "Delhi Capitals",
+     "team_b": "Mumbai Indians",
+     "matches": 10,
+     "wins_a": 5,
+     "wins_b": 5
+    },
+    {
+     "team_a": "Gujarat Giants",
+     "team_b": "Mumbai Indians",
+     "matches": 9,
+     "wins_a": 1,
+     "wins_b": 8
+    },
+    {
+     "team_a": "Delhi Capitals",
+     "team_b": "Gujarat Giants",
+     "matches": 9,
+     "wins_a": 5,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Mumbai Indians",
+     "team_b": "UP Warriorz",
+     "matches": 9,
+     "wins_a": 5,
+     "wins_b": 4
+    },
+    {
+     "team_a": "Gujarat Giants",
+     "team_b": "UP Warriorz",
+     "matches": 8,
+     "wins_a": 5,
+     "wins_b": 3
+    },
+    {
+     "team_a": "Delhi Capitals",
+     "team_b": "UP Warriorz",
+     "matches": 8,
+     "wins_a": 6,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Delhi Capitals",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 5,
+     "wins_a": 4,
+     "wins_b": 1
+    },
+    {
+     "team_a": "Mumbai Indians",
+     "team_b": "Royal Challengers Bangalore",
+     "matches": 5,
+     "wins_a": 3,
+     "wins_b": 2
+    },
+    {
+     "team_a": "Delhi Capitals",
+     "team_b": "Royal Challengers Bengaluru",
+     "matches": 5,
+     "wins_a": 2,
+     "wins_b": 3
+    }
+   ]
   }
- }
+ },
+ "all_recent_matches": [
+  {
+   "date": "2026-11-25",
+   "teams": [
+    "Ireland",
+    "Sri Lanka"
+   ],
+   "venue": "Karwan Sports Club Cricket Ground, Ajman",
+   "winner": "Sri Lanka",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-25",
+   "teams": [
+    "Malaysia",
+    "China"
+   ],
+   "venue": "Bayuemas Oval, Kuala Lumpur",
+   "winner": "Malaysia",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-25",
+   "teams": [
+    "Bangladesh",
+    "South Africa"
+   ],
+   "venue": "SuperSport Park, Centurion",
+   "winner": "South Africa",
+   "dataset": "Test matches"
+  },
+  {
+   "date": "2026-11-25",
+   "teams": [
+    "Brisbane Heat",
+    "Melbourne Renegades"
+   ],
+   "venue": "Junction Oval, Melbourne",
+   "winner": "Melbourne Renegades",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-24",
+   "teams": [
+    "Australia",
+    "England"
+   ],
+   "venue": "People First Stadium, Carrara",
+   "winner": "England",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-24",
+   "teams": [
+    "Indonesia",
+    "China"
+   ],
+   "venue": "Bayuemas Oval, Kuala Lumpur",
+   "winner": "Indonesia",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-23",
+   "teams": [
+    "Sri Lanka",
+    "Pakistan"
+   ],
+   "venue": "Karwan Sports Club Cricket Ground, Ajman",
+   "winner": "Sri Lanka",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-23",
+   "teams": [
+    "Scotland",
+    "Zimbabwe"
+   ],
+   "venue": "Karwan Sports Club Cricket Ground, Ajman",
+   "winner": "Scotland",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-23",
+   "teams": [
+    "Ireland",
+    "Netherlands"
+   ],
+   "venue": "Seven Districts Sports Club, Ajman",
+   "winner": "Ireland",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-23",
+   "teams": [
+    "Malaysia",
+    "Indonesia"
+   ],
+   "venue": "Bayuemas Oval, Kuala Lumpur",
+   "winner": "Indonesia",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-23",
+   "teams": [
+    "New Zealand",
+    "India"
+   ],
+   "venue": "Basin Reserve, Wellington",
+   "winner": null,
+   "dataset": "Test matches"
+  },
+  {
+   "date": "2026-11-22",
+   "teams": [
+    "Netherlands",
+    "Sri Lanka"
+   ],
+   "venue": "Karwan Sports Club Cricket Ground, Ajman",
+   "winner": "Sri Lanka",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-22",
+   "teams": [
+    "Scotland",
+    "Pakistan"
+   ],
+   "venue": "Seven Districts Sports Club, Ajman",
+   "winner": "Pakistan",
+   "dataset": "T20 internationals"
+  },
+  {
+   "date": "2026-11-22",
+   "teams": [
+    "United Arab Emirates",
+    "Nepal"
+   ],
+   "venue": "University of Doha for Science and Technology",
+   "winner": "Nepal",
+   "dataset": "One-day internationals"
+  },
+  {
+   "date": "2026-11-22",
+   "teams": [
+    "Adelaide Strikers",
+    "Brisbane Heat"
+   ],
+   "venue": "Allan Border Field, Brisbane",
+   "winner": "Adelaide Strikers",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-22",
+   "teams": [
+    "Melbourne Stars",
+    "Melbourne Renegades"
+   ],
+   "venue": "Junction Oval, Melbourne",
+   "winner": null,
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-21",
+   "teams": [
+    "Sydney Thunder",
+    "Hobart Hurricanes"
+   ],
+   "venue": "Bellerive Oval, Hobart",
+   "winner": "Hobart Hurricanes",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-21",
+   "teams": [
+    "Perth Scorchers",
+    "Sydney Sixers"
+   ],
+   "venue": "North Sydney Oval",
+   "winner": "Sydney Sixers",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-20",
+   "teams": [
+    "Sri Lanka",
+    "Pakistan"
+   ],
+   "venue": "Rawalpindi Cricket Stadium",
+   "winner": "Pakistan",
+   "dataset": "Test matches"
+  },
+  {
+   "date": "2026-11-20",
+   "teams": [
+    "Melbourne Renegades",
+    "Adelaide Strikers"
+   ],
+   "venue": "Adelaide Oval",
+   "winner": "Adelaide Strikers",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-19",
+   "teams": [
+    "Bangladesh",
+    "South Africa"
+   ],
+   "venue": "Wanderers Stadium, Johannesburg",
+   "winner": "South Africa",
+   "dataset": "Test matches"
+  },
+  {
+   "date": "2026-11-19",
+   "teams": [
+    "Perth Scorchers",
+    "Hobart Hurricanes"
+   ],
+   "venue": "Allan Border Field, Brisbane",
+   "winner": "Perth Scorchers",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-19",
+   "teams": [
+    "Brisbane Heat",
+    "Sydney Thunder"
+   ],
+   "venue": "Allan Border Field, Brisbane",
+   "winner": "Sydney Thunder",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-18",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "venue": "Bellerive Oval, Hobart",
+   "winner": "England",
+   "dataset": "One-day internationals"
+  },
+  {
+   "date": "2026-11-17",
+   "teams": [
+    "Adelaide Strikers",
+    "Sydney Sixers"
+   ],
+   "venue": "Karen Rolton Oval, Adelaide",
+   "winner": "Sydney Sixers",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-16",
+   "teams": [
+    "Melbourne Stars",
+    "Sydney Thunder"
+   ],
+   "venue": "Drummoyne Oval, Sydney",
+   "winner": "Melbourne Stars",
+   "dataset": "Women's Big Bash League"
+  },
+  {
+   "date": "2026-11-15",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "venue": "Adelaide Oval",
+   "winner": "England",
+   "dataset": "One-day internationals"
+  },
+  {
+   "date": "2026-11-15",
+   "teams": [
+    "India",
+    "New Zealand"
+   ],
+   "venue": "Bay Oval, Mount Maunganui",
+   "winner": "India",
+   "dataset": "One-day internationals"
+  },
+  {
+   "date": "2026-11-13",
+   "teams": [
+    "England",
+    "Australia"
+   ],
+   "venue": "Perth Stadium",
+   "winner": "Australia",
+   "dataset": "One-day internationals"
+  },
+  {
+   "date": "2026-11-13",
+   "teams": [
+    "New Zealand",
+    "India"
+   ],
+   "venue": "Bay Oval, Mount Maunganui",
+   "winner": "New Zealand",
+   "dataset": "One-day internationals"
+  }
+ ]
 }
