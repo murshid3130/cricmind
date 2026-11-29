@@ -6765,7 +6765,269 @@
      "runs_conceded": 499,
      "economy": 6.93
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Peshawar Zalmi",
+     "matches": 124,
+     "wins": 68,
+     "losses": 54,
+     "win_pct": 54.84
+    },
+    {
+     "team": "Islamabad United",
+     "matches": 123,
+     "wins": 67,
+     "losses": 55,
+     "win_pct": 54.47
+    },
+    {
+     "team": "Quetta Gladiators",
+     "matches": 114,
+     "wins": 55,
+     "losses": 57,
+     "win_pct": 48.25
+    },
+    {
+     "team": "Lahore Qalandars",
+     "matches": 117,
+     "wins": 53,
+     "losses": 60,
+     "win_pct": 45.3
+    },
+    {
+     "team": "Multan Sultans",
+     "matches": 99,
+     "wins": 52,
+     "losses": 45,
+     "win_pct": 52.53
+    },
+    {
+     "team": "Karachi Kings",
+     "matches": 114,
+     "wins": 47,
+     "losses": 64,
+     "win_pct": 41.23
+    },
+    {
+     "team": "Hyderabad Kingsmen",
+     "matches": 13,
+     "wins": 7,
+     "losses": 6,
+     "win_pct": 53.85
+    },
+    {
+     "team": "Rawalpindiz",
+     "matches": 10,
+     "wins": 1,
+     "losses": 9,
+     "win_pct": 10.0
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Gaddafi Stadium, Lahore",
+     "matches": 86
+    },
+    {
+     "venue": "Dubai International Cricket Stadium",
+     "matches": 60
+    },
+    {
+     "venue": "National Stadium, Karachi",
+     "matches": 50
+    },
+    {
+     "venue": "National Bank Cricket Arena, Karachi",
+     "matches": 47
+    },
+    {
+     "venue": "Sharjah Cricket Stadium",
+     "matches": 38
+    },
+    {
+     "venue": "Rawalpindi Cricket Stadium",
+     "matches": 36
+    },
+    {
+     "venue": "Sheikh Zayed Stadium, Abu Dhabi",
+     "matches": 24
+    },
+    {
+     "venue": "Multan Cricket Stadium",
+     "matches": 16
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "Babar Azam",
+      "count": 4
+     },
+     {
+      "name": "Usman Khan",
+      "count": 4
+     },
+     {
+      "name": "Kamran Akmal",
+      "count": 3
+     },
+     {
+      "name": "RR Rossouw",
+      "count": 3
+     },
+     {
+      "name": "Fakhar Zaman",
+      "count": 3
+     },
+     {
+      "name": "Sharjeel Khan",
+      "count": 2
+     },
+     {
+      "name": "JJ Roy",
+      "count": 2
+     },
+     {
+      "name": "Mohammad Rizwan",
+      "count": 2
+     },
+     {
+      "name": "Sahibzada Farhan",
+      "count": 2
+     },
+     {
+      "name": "CA Ingram",
+      "count": 1
+     }
+    ],
+    "fifties": [
+     {
+      "name": "Babar Azam",
+      "count": 39
+     },
+     {
+      "name": "Fakhar Zaman",
+      "count": 27
+     },
+     {
+      "name": "Mohammad Rizwan",
+      "count": 21
+     },
+     {
+      "name": "Shoaib Malik",
+      "count": 15
+     },
+     {
+      "name": "RR Rossouw",
+      "count": 14
+     },
+     {
+      "name": "C Munro",
+      "count": 13
+     },
+     {
+      "name": "Kamran Akmal",
+      "count": 12
+     },
+     {
+      "name": "L Ronchi",
+      "count": 10
+     },
+     {
+      "name": "Shan Masood",
+      "count": 10
+     },
+     {
+      "name": "JJ Roy",
+      "count": 9
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "Shaheen Shah Afridi",
+      "count": 2
+     },
+     {
+      "name": "Faheem Ashraf",
+      "count": 2
+     },
+     {
+      "name": "Umar Gul",
+      "count": 1
+     },
+     {
+      "name": "Rashid Khan",
+      "count": 1
+     },
+     {
+      "name": "Naseem Shah",
+      "count": 1
+     },
+     {
+      "name": "Shadab Khan",
+      "count": 1
+     },
+     {
+      "name": "Ihsanullah",
+      "count": 1
+     },
+     {
+      "name": "Abbas Afridi",
+      "count": 1
+     },
+     {
+      "name": "Arif Yaqoob",
+      "count": 1
+     },
+     {
+      "name": "Usama Mir",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "Hasan Ali",
+      "count": 6
+     },
+     {
+      "name": "Shaheen Shah Afridi",
+      "count": 4
+     },
+     {
+      "name": "Mohammad Amir",
+      "count": 3
+     },
+     {
+      "name": "Shadab Khan",
+      "count": 3
+     },
+     {
+      "name": "Abbas Afridi",
+      "count": 3
+     },
+     {
+      "name": "GD Elliott",
+      "count": 2
+     },
+     {
+      "name": "SR Patel",
+      "count": 2
+     },
+     {
+      "name": "Usman Shinwari",
+      "count": 2
+     },
+     {
+      "name": "Rahat Ali",
+      "count": 2
+     },
+     {
+      "name": "Haris Rauf",
+      "count": 2
+     }
+    ]
+   }
   },
   "t20i": {
    "label": "T20 internationals",
@@ -110493,7 +110755,326 @@
      "runs_conceded": 30,
      "economy": 15.0
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "India",
+     "matches": 474,
+     "wins": 296,
+     "losses": 158,
+     "win_pct": 62.45
+    },
+    {
+     "team": "England",
+     "matches": 412,
+     "wins": 258,
+     "losses": 138,
+     "win_pct": 62.62
+    },
+    {
+     "team": "Australia",
+     "matches": 390,
+     "wins": 250,
+     "losses": 122,
+     "win_pct": 64.1
+    },
+    {
+     "team": "Pakistan",
+     "matches": 460,
+     "wins": 232,
+     "losses": 211,
+     "win_pct": 50.43
+    },
+    {
+     "team": "New Zealand",
+     "matches": 407,
+     "wins": 206,
+     "losses": 175,
+     "win_pct": 50.61
+    },
+    {
+     "team": "South Africa",
+     "matches": 395,
+     "wins": 204,
+     "losses": 179,
+     "win_pct": 51.65
+    },
+    {
+     "team": "West Indies",
+     "matches": 394,
+     "wins": 170,
+     "losses": 203,
+     "win_pct": 43.15
+    },
+    {
+     "team": "Sri Lanka",
+     "matches": 386,
+     "wins": 168,
+     "losses": 207,
+     "win_pct": 43.52
+    },
+    {
+     "team": "Uganda",
+     "matches": 223,
+     "wins": 153,
+     "losses": 68,
+     "win_pct": 68.61
+    },
+    {
+     "team": "United Arab Emirates",
+     "matches": 245,
+     "wins": 146,
+     "losses": 95,
+     "win_pct": 59.59
+    },
+    {
+     "team": "Ireland",
+     "matches": 290,
+     "wins": 140,
+     "losses": 142,
+     "win_pct": 48.28
+    },
+    {
+     "team": "Bangladesh",
+     "matches": 335,
+     "wins": 133,
+     "losses": 196,
+     "win_pct": 39.7
+    },
+    {
+     "team": "Nepal",
+     "matches": 212,
+     "wins": 122,
+     "losses": 82,
+     "win_pct": 57.55
+    },
+    {
+     "team": "Hong Kong",
+     "matches": 234,
+     "wins": 118,
+     "losses": 108,
+     "win_pct": 50.43
+    },
+    {
+     "team": "Namibia",
+     "matches": 212,
+     "wins": 115,
+     "losses": 94,
+     "win_pct": 54.25
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Gahanga International Cricket Stadium",
+     "matches": 190
+    },
+    {
+     "venue": "Bayuemas Oval, Kuala Lumpur",
+     "matches": 154
+    },
+    {
+     "venue": "Al Amerat Cricket Ground Oman Cricket (Ministry Turf 1)",
+     "matches": 134
+    },
+    {
+     "venue": "Dubai International Cricket Stadium",
+     "matches": 127
+    },
+    {
+     "venue": "Terdthai Cricket Ground, Bangkok",
+     "matches": 114
+    },
+    {
+     "venue": "Moara Vlasiei Cricket Ground, Ilfov County",
+     "matches": 101
+    },
+    {
+     "venue": "Udayana Cricket Ground, Bali",
+     "matches": 98
+    },
+    {
+     "venue": "YSD-UKM Cricket Oval, Bangi",
+     "matches": 89
+    },
+    {
+     "venue": "Botswana Cricket Association Oval 1, Gaborone",
+     "matches": 87
+    },
+    {
+     "venue": "Harare Sports Club",
+     "matches": 78
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "GJ Maxwell",
+      "count": 5
+     },
+     {
+      "name": "ER Oza",
+      "count": 5
+     },
+     {
+      "name": "RG Sharma",
+      "count": 4
+     },
+     {
+      "name": "AC Jayangani",
+      "count": 4
+     },
+     {
+      "name": "SA Yadav",
+      "count": 4
+     },
+     {
+      "name": "PD Salt",
+      "count": 4
+     },
+     {
+      "name": "L Wolvaardt",
+      "count": 4
+     },
+     {
+      "name": "Karanbir Singh",
+      "count": 4
+     },
+     {
+      "name": "SD Hope",
+      "count": 3
+     },
+     {
+      "name": "Abhishek Sharma",
+      "count": 3
+     }
+    ],
+    "fifties": [
+     {
+      "name": "Babar Azam",
+      "count": 38
+     },
+     {
+      "name": "V Kohli",
+      "count": 37
+     },
+     {
+      "name": "S Mandhana",
+      "count": 36
+     },
+     {
+      "name": "RG Sharma",
+      "count": 31
+     },
+     {
+      "name": "BL Mooney",
+      "count": 31
+     },
+     {
+      "name": "JC Buttler",
+      "count": 30
+     },
+     {
+      "name": "Mohammad Rizwan",
+      "count": 30
+     },
+     {
+      "name": "DA Warner",
+      "count": 28
+     },
+     {
+      "name": "Virandeep Singh",
+      "count": 25
+     },
+     {
+      "name": "SA Yadav",
+      "count": 24
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "KY Chan",
+      "count": 4
+     },
+     {
+      "name": "Rizwan Butt",
+      "count": 4
+     },
+     {
+      "name": "T Putthawong",
+      "count": 3
+     },
+     {
+      "name": "Ali Dawood",
+      "count": 2
+     },
+     {
+      "name": "KMA Paul",
+      "count": 2
+     },
+     {
+      "name": "Imran Tahir",
+      "count": 2
+     },
+     {
+      "name": "Kuldeep Yadav",
+      "count": 2
+     },
+     {
+      "name": "S Ismail",
+      "count": 2
+     },
+     {
+      "name": "Shakib Al Hasan",
+      "count": 2
+     },
+     {
+      "name": "AC Agar",
+      "count": 2
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "Ehsan Khan",
+      "count": 8
+     },
+     {
+      "name": "Ali Dawood",
+      "count": 7
+     },
+     {
+      "name": "JA Duffy",
+      "count": 6
+     },
+     {
+      "name": "Shakib Al Hasan",
+      "count": 6
+     },
+     {
+      "name": "Junaid Siddique",
+      "count": 5
+     },
+     {
+      "name": "JO Holder",
+      "count": 5
+     },
+     {
+      "name": "PWH de Silva",
+      "count": 5
+     },
+     {
+      "name": "J Mbabazi",
+      "count": 5
+     },
+     {
+      "name": "A Zampa",
+      "count": 5
+     },
+     {
+      "name": "Kaleem Sana",
+      "count": 5
+     }
+    ]
+   }
   },
   "odi": {
    "label": "One-day internationals",
@@ -148757,7 +149338,326 @@
      "runs_conceded": 0,
      "economy": null
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Australia",
+     "matches": 613,
+     "wins": 409,
+     "losses": 180,
+     "win_pct": 66.72
+    },
+    {
+     "team": "India",
+     "matches": 664,
+     "wins": 394,
+     "losses": 239,
+     "win_pct": 59.34
+    },
+    {
+     "team": "England",
+     "matches": 599,
+     "wins": 322,
+     "losses": 247,
+     "win_pct": 53.76
+    },
+    {
+     "team": "South Africa",
+     "matches": 548,
+     "wins": 320,
+     "losses": 202,
+     "win_pct": 58.39
+    },
+    {
+     "team": "New Zealand",
+     "matches": 521,
+     "wins": 262,
+     "losses": 229,
+     "win_pct": 50.29
+    },
+    {
+     "team": "Sri Lanka",
+     "matches": 590,
+     "wins": 257,
+     "losses": 298,
+     "win_pct": 43.56
+    },
+    {
+     "team": "Pakistan",
+     "matches": 539,
+     "wins": 252,
+     "losses": 266,
+     "win_pct": 46.75
+    },
+    {
+     "team": "West Indies",
+     "matches": 504,
+     "wins": 182,
+     "losses": 293,
+     "win_pct": 36.11
+    },
+    {
+     "team": "Bangladesh",
+     "matches": 399,
+     "wins": 149,
+     "losses": 234,
+     "win_pct": 37.34
+    },
+    {
+     "team": "Zimbabwe",
+     "matches": 324,
+     "wins": 75,
+     "losses": 234,
+     "win_pct": 23.15
+    },
+    {
+     "team": "Scotland",
+     "matches": 135,
+     "wins": 70,
+     "losses": 57,
+     "win_pct": 51.85
+    },
+    {
+     "team": "Ireland",
+     "matches": 207,
+     "wins": 68,
+     "losses": 122,
+     "win_pct": 32.85
+    },
+    {
+     "team": "Nepal",
+     "matches": 95,
+     "wins": 48,
+     "losses": 44,
+     "win_pct": 50.53
+    },
+    {
+     "team": "United Arab Emirates",
+     "matches": 134,
+     "wins": 48,
+     "losses": 84,
+     "win_pct": 35.82
+    },
+    {
+     "team": "United States of America",
+     "matches": 91,
+     "wins": 47,
+     "losses": 41,
+     "win_pct": 51.65
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Harare Sports Club",
+     "matches": 133
+    },
+    {
+     "venue": "Shere Bangla National Stadium, Mirpur",
+     "matches": 128
+    },
+    {
+     "venue": "R Premadasa Stadium, Colombo",
+     "matches": 108
+    },
+    {
+     "venue": "Dubai International Cricket Stadium",
+     "matches": 61
+    },
+    {
+     "venue": "Queens Sports Club, Bulawayo",
+     "matches": 59
+    },
+    {
+     "venue": "Rangiri Dambulla International Stadium",
+     "matches": 51
+    },
+    {
+     "venue": "Gaddafi Stadium, Lahore",
+     "matches": 50
+    },
+    {
+     "venue": "The Oval",
+     "matches": 49
+    },
+    {
+     "venue": "Sydney Cricket Ground",
+     "matches": 49
+    },
+    {
+     "venue": "SuperSport Park, Centurion",
+     "matches": 46
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "V Kohli",
+      "count": 55
+     },
+     {
+      "name": "RG Sharma",
+      "count": 34
+     },
+     {
+      "name": "HM Amla",
+      "count": 26
+     },
+     {
+      "name": "AB de Villiers",
+      "count": 25
+     },
+     {
+      "name": "KC Sangakkara",
+      "count": 24
+     },
+     {
+      "name": "Q de Kock",
+      "count": 23
+     },
+     {
+      "name": "DA Warner",
+      "count": 21
+     },
+     {
+      "name": "TM Dilshan",
+      "count": 21
+     },
+     {
+      "name": "SD Hope",
+      "count": 20
+     },
+     {
+      "name": "Babar Azam",
+      "count": 20
+     }
+    ],
+    "fifties": [
+     {
+      "name": "V Kohli",
+      "count": 78
+     },
+     {
+      "name": "KC Sangakkara",
+      "count": 76
+     },
+     {
+      "name": "MS Dhoni",
+      "count": 72
+     },
+     {
+      "name": "RG Sharma",
+      "count": 61
+     },
+     {
+      "name": "Tamim Iqbal",
+      "count": 55
+     },
+     {
+      "name": "Shakib Al Hasan",
+      "count": 52
+     },
+     {
+      "name": "AB de Villiers",
+      "count": 52
+     },
+     {
+      "name": "DPMD Jayawardene",
+      "count": 51
+     },
+     {
+      "name": "MJ Clarke",
+      "count": 50
+     },
+     {
+      "name": "JE Root",
+      "count": 49
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "MA Starc",
+      "count": 9
+     },
+     {
+      "name": "SL Malinga",
+      "count": 7
+     },
+     {
+      "name": "B Lee",
+      "count": 7
+     },
+     {
+      "name": "Shahid Afridi",
+      "count": 7
+     },
+     {
+      "name": "TA Boult",
+      "count": 6
+     },
+     {
+      "name": "Mohammed Shami",
+      "count": 6
+     },
+     {
+      "name": "Mustafizur Rahman",
+      "count": 6
+     },
+     {
+      "name": "Hasan Ali",
+      "count": 4
+     },
+     {
+      "name": "Bilal Khan",
+      "count": 4
+     },
+     {
+      "name": "Karan KC",
+      "count": 4
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "MJ Henry",
+      "count": 13
+     },
+     {
+      "name": "A Zampa",
+      "count": 12
+     },
+     {
+      "name": "MA Starc",
+      "count": 11
+     },
+     {
+      "name": "CR Woakes",
+      "count": 11
+     },
+     {
+      "name": "SL Malinga",
+      "count": 11
+     },
+     {
+      "name": "Kuldeep Yadav",
+      "count": 10
+     },
+     {
+      "name": "AU Rashid",
+      "count": 10
+     },
+     {
+      "name": "TA Boult",
+      "count": 10
+     },
+     {
+      "name": "JM Anderson",
+      "count": 10
+     },
+     {
+      "name": "Mohammed Shami",
+      "count": 9
+     }
+    ]
+   }
   },
   "test": {
    "label": "Test matches",
@@ -166301,7 +167201,305 @@
      "runs_conceded": 0,
      "economy": null
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Australia",
+     "matches": 249,
+     "wins": 137,
+     "losses": 68,
+     "win_pct": 55.02
+    },
+    {
+     "team": "England",
+     "matches": 297,
+     "wins": 127,
+     "losses": 106,
+     "win_pct": 42.76
+    },
+    {
+     "team": "India",
+     "matches": 229,
+     "wins": 110,
+     "losses": 61,
+     "win_pct": 48.03
+    },
+    {
+     "team": "South Africa",
+     "matches": 201,
+     "wins": 104,
+     "losses": 65,
+     "win_pct": 51.74
+    },
+    {
+     "team": "New Zealand",
+     "matches": 170,
+     "wins": 70,
+     "losses": 66,
+     "win_pct": 41.18
+    },
+    {
+     "team": "Sri Lanka",
+     "matches": 180,
+     "wins": 67,
+     "losses": 73,
+     "win_pct": 37.22
+    },
+    {
+     "team": "Pakistan",
+     "matches": 166,
+     "wins": 58,
+     "losses": 76,
+     "win_pct": 34.94
+    },
+    {
+     "team": "West Indies",
+     "matches": 175,
+     "wins": 40,
+     "losses": 94,
+     "win_pct": 22.86
+    },
+    {
+     "team": "Bangladesh",
+     "matches": 129,
+     "wins": 26,
+     "losses": 87,
+     "win_pct": 20.16
+    },
+    {
+     "team": "Zimbabwe",
+     "matches": 50,
+     "wins": 6,
+     "losses": 41,
+     "win_pct": 12.0
+    },
+    {
+     "team": "Ireland",
+     "matches": 11,
+     "wins": 2,
+     "losses": 9,
+     "win_pct": 18.18
+    },
+    {
+     "team": "ICC World XI",
+     "matches": 1,
+     "wins": 0,
+     "losses": 1,
+     "win_pct": 0.0
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Lord's",
+     "matches": 43
+    },
+    {
+     "venue": "Galle International Stadium",
+     "matches": 40
+    },
+    {
+     "venue": "Shere Bangla National Stadium, Mirpur",
+     "matches": 29
+    },
+    {
+     "venue": "Basin Reserve, Wellington",
+     "matches": 29
+    },
+    {
+     "venue": "Newlands, Cape Town",
+     "matches": 27
+    },
+    {
+     "venue": "Sydney Cricket Ground",
+     "matches": 25
+    },
+    {
+     "venue": "The Oval",
+     "matches": 24
+    },
+    {
+     "venue": "Melbourne Cricket Ground",
+     "matches": 23
+    },
+    {
+     "venue": "Brisbane Cricket Ground",
+     "matches": 22
+    },
+    {
+     "venue": "Adelaide Oval",
+     "matches": 21
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "JE Root",
+      "count": 41
+     },
+     {
+      "name": "SPD Smith",
+      "count": 37
+     },
+     {
+      "name": "KS Williamson",
+      "count": 33
+     },
+     {
+      "name": "AN Cook",
+      "count": 33
+     },
+     {
+      "name": "V Kohli",
+      "count": 30
+     },
+     {
+      "name": "KC Sangakkara",
+      "count": 29
+     },
+     {
+      "name": "HM Amla",
+      "count": 28
+     },
+     {
+      "name": "JH Kallis",
+      "count": 28
+     },
+     {
+      "name": "MJ Clarke",
+      "count": 27
+     },
+     {
+      "name": "DA Warner",
+      "count": 26
+     }
+    ],
+    "fifties": [
+     {
+      "name": "JE Root",
+      "count": 69
+     },
+     {
+      "name": "AN Cook",
+      "count": 57
+     },
+     {
+      "name": "SPD Smith",
+      "count": 45
+     },
+     {
+      "name": "AD Mathews",
+      "count": 45
+     },
+     {
+      "name": "AB de Villiers",
+      "count": 42
+     },
+     {
+      "name": "IR Bell",
+      "count": 42
+     },
+     {
+      "name": "HM Amla",
+      "count": 39
+     },
+     {
+      "name": "Misbah-ul-Haq",
+      "count": 39
+     },
+     {
+      "name": "KS Williamson",
+      "count": 38
+     },
+     {
+      "name": "FDM Karunaratne",
+      "count": 38
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "R Ashwin",
+      "count": 37
+     },
+     {
+      "name": "HMRKB Herath",
+      "count": 34
+     },
+     {
+      "name": "JM Anderson",
+      "count": 31
+     },
+     {
+      "name": "DW Steyn",
+      "count": 26
+     },
+     {
+      "name": "NM Lyon",
+      "count": 24
+     },
+     {
+      "name": "M Muralitharan",
+      "count": 21
+     },
+     {
+      "name": "MA Starc",
+      "count": 20
+     },
+     {
+      "name": "SCJ Broad",
+      "count": 20
+     },
+     {
+      "name": "Taijul Islam",
+      "count": 19
+     },
+     {
+      "name": "K Rabada",
+      "count": 18
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "JM Anderson",
+      "count": 30
+     },
+     {
+      "name": "SCJ Broad",
+      "count": 28
+     },
+     {
+      "name": "DW Steyn",
+      "count": 27
+     },
+     {
+      "name": "NM Lyon",
+      "count": 26
+     },
+     {
+      "name": "R Ashwin",
+      "count": 24
+     },
+     {
+      "name": "MA Starc",
+      "count": 21
+     },
+     {
+      "name": "TG Southee",
+      "count": 19
+     },
+     {
+      "name": "TA Boult",
+      "count": 18
+     },
+     {
+      "name": "M Morkel",
+      "count": 18
+     },
+     {
+      "name": "PJ Cummins",
+      "count": 17
+     }
+    ]
+   }
   },
   "ipl": {
    "label": "Indian Premier League",
@@ -177867,7 +179065,326 @@
      "runs_conceded": 333,
      "economy": 9.84
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Mumbai Indians",
+     "matches": 291,
+     "wins": 155,
+     "losses": 132,
+     "win_pct": 53.26
+    },
+    {
+     "team": "Chennai Super Kings",
+     "matches": 266,
+     "wins": 148,
+     "losses": 116,
+     "win_pct": 55.64
+    },
+    {
+     "team": "Kolkata Knight Riders",
+     "matches": 278,
+     "wins": 140,
+     "losses": 131,
+     "win_pct": 50.36
+    },
+    {
+     "team": "Rajasthan Royals",
+     "matches": 251,
+     "wins": 123,
+     "losses": 122,
+     "win_pct": 49.0
+    },
+    {
+     "team": "Royal Challengers Bangalore",
+     "matches": 240,
+     "wins": 114,
+     "losses": 120,
+     "win_pct": 47.5
+    },
+    {
+     "team": "Sunrisers Hyderabad",
+     "matches": 211,
+     "wins": 102,
+     "losses": 104,
+     "win_pct": 48.34
+    },
+    {
+     "team": "Kings XI Punjab",
+     "matches": 190,
+     "wins": 85,
+     "losses": 101,
+     "win_pct": 44.74
+    },
+    {
+     "team": "Delhi Daredevils",
+     "matches": 161,
+     "wins": 67,
+     "losses": 91,
+     "win_pct": 41.61
+    },
+    {
+     "team": "Delhi Capitals",
+     "matches": 120,
+     "wins": 58,
+     "losses": 56,
+     "win_pct": 48.33
+    },
+    {
+     "team": "Gujarat Titans",
+     "matches": 77,
+     "wins": 47,
+     "losses": 30,
+     "win_pct": 61.04
+    },
+    {
+     "team": "Punjab Kings",
+     "matches": 88,
+     "wins": 41,
+     "losses": 44,
+     "win_pct": 46.59
+    },
+    {
+     "team": "Lucknow Super Giants",
+     "matches": 72,
+     "wins": 34,
+     "losses": 36,
+     "win_pct": 47.22
+    },
+    {
+     "team": "Royal Challengers Bengaluru",
+     "matches": 46,
+     "wins": 29,
+     "losses": 17,
+     "win_pct": 63.04
+    },
+    {
+     "team": "Deccan Chargers",
+     "matches": 75,
+     "wins": 29,
+     "losses": 46,
+     "win_pct": 38.67
+    },
+    {
+     "team": "Gujarat Lions",
+     "matches": 30,
+     "wins": 13,
+     "losses": 16,
+     "win_pct": 43.33
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Wankhede Stadium, Mumbai",
+     "matches": 132
+    },
+    {
+     "venue": "Eden Gardens, Kolkata",
+     "matches": 107
+    },
+    {
+     "venue": "MA Chidambaram Stadium",
+     "matches": 98
+    },
+    {
+     "venue": "Rajiv Gandhi International Stadium, Uppal",
+     "matches": 90
+    },
+    {
+     "venue": "Feroz Shah Kotla, Delhi",
+     "matches": 74
+    },
+    {
+     "venue": "Sawai Mansingh Stadium, Jaipur",
+     "matches": 68
+    },
+    {
+     "venue": "M Chinnaswamy Stadium, Bengaluru",
+     "matches": 62
+    },
+    {
+     "venue": "Dubai International Cricket Stadium",
+     "matches": 46
+    },
+    {
+     "venue": "Narendra Modi Stadium, Ahmedabad",
+     "matches": 45
+    },
+    {
+     "venue": "Maharashtra Cricket Association Stadium, Pune",
+     "matches": 42
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "V Kohli",
+      "count": 9
+     },
+     {
+      "name": "JC Buttler",
+      "count": 7
+     },
+     {
+      "name": "CH Gayle",
+      "count": 6
+     },
+     {
+      "name": "KL Rahul",
+      "count": 6
+     },
+     {
+      "name": "SV Samson",
+      "count": 5
+     },
+     {
+      "name": "Shubman Gill",
+      "count": 5
+     },
+     {
+      "name": "DA Warner",
+      "count": 4
+     },
+     {
+      "name": "SR Watson",
+      "count": 4
+     },
+     {
+      "name": "Q de Kock",
+      "count": 3
+     },
+     {
+      "name": "B Sai Sudharsan",
+      "count": 3
+     }
+    ],
+    "fifties": [
+     {
+      "name": "V Kohli",
+      "count": 68
+     },
+     {
+      "name": "DA Warner",
+      "count": 62
+     },
+     {
+      "name": "S Dhawan",
+      "count": 51
+     },
+     {
+      "name": "RG Sharma",
+      "count": 49
+     },
+     {
+      "name": "KL Rahul",
+      "count": 45
+     },
+     {
+      "name": "AB de Villiers",
+      "count": 40
+     },
+     {
+      "name": "SK Raina",
+      "count": 39
+     },
+     {
+      "name": "F du Plessis",
+      "count": 39
+     },
+     {
+      "name": "G Gambhir",
+      "count": 36
+     },
+     {
+      "name": "AM Rahane",
+      "count": 35
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "B Kumar",
+      "count": 2
+     },
+     {
+      "name": "JD Unadkat",
+      "count": 2
+     },
+     {
+      "name": "JJ Bumrah",
+      "count": 2
+     },
+     {
+      "name": "JP Faulkner",
+      "count": 2
+     },
+     {
+      "name": "AJ Tye",
+      "count": 1
+     },
+     {
+      "name": "AS Rajpoot",
+      "count": 1
+     },
+     {
+      "name": "AS Joseph",
+      "count": 1
+     },
+     {
+      "name": "CV Varun",
+      "count": 1
+     },
+     {
+      "name": "HV Patel",
+      "count": 1
+     },
+     {
+      "name": "AD Russell",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "YS Chahal",
+      "count": 8
+     },
+     {
+      "name": "SP Narine",
+      "count": 7
+     },
+     {
+      "name": "K Rabada",
+      "count": 6
+     },
+     {
+      "name": "SL Malinga",
+      "count": 6
+     },
+     {
+      "name": "CH Morris",
+      "count": 4
+     },
+     {
+      "name": "Kuldeep Yadav",
+      "count": 4
+     },
+     {
+      "name": "A Mishra",
+      "count": 4
+     },
+     {
+      "name": "HV Patel",
+      "count": 4
+     },
+     {
+      "name": "UT Yadav",
+      "count": 3
+     },
+     {
+      "name": "Mohammed Siraj",
+      "count": 3
+     }
+    ]
+   }
   },
   "bbl": {
    "label": "Big Bash League",
@@ -185555,7 +187072,277 @@
      "runs_conceded": 213,
      "economy": 8.41
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Perth Scorchers",
+     "matches": 175,
+     "wins": 108,
+     "losses": 64,
+     "win_pct": 61.71
+    },
+    {
+     "team": "Sydney Sixers",
+     "matches": 175,
+     "wins": 102,
+     "losses": 64,
+     "win_pct": 58.29
+    },
+    {
+     "team": "Hobart Hurricanes",
+     "matches": 162,
+     "wins": 81,
+     "losses": 78,
+     "win_pct": 50.0
+    },
+    {
+     "team": "Melbourne Stars",
+     "matches": 166,
+     "wins": 79,
+     "losses": 85,
+     "win_pct": 47.59
+    },
+    {
+     "team": "Adelaide Strikers",
+     "matches": 164,
+     "wins": 77,
+     "losses": 84,
+     "win_pct": 46.95
+    },
+    {
+     "team": "Brisbane Heat",
+     "matches": 163,
+     "wins": 73,
+     "losses": 87,
+     "win_pct": 44.79
+    },
+    {
+     "team": "Sydney Thunder",
+     "matches": 161,
+     "wins": 64,
+     "losses": 91,
+     "win_pct": 39.75
+    },
+    {
+     "team": "Melbourne Renegades",
+     "matches": 158,
+     "wins": 63,
+     "losses": 94,
+     "win_pct": 39.87
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Adelaide Oval",
+     "matches": 83
+    },
+    {
+     "venue": "Melbourne Cricket Ground",
+     "matches": 75
+    },
+    {
+     "venue": "Bellerive Oval, Hobart",
+     "matches": 71
+    },
+    {
+     "venue": "Sydney Cricket Ground",
+     "matches": 70
+    },
+    {
+     "venue": "Brisbane Cricket Ground",
+     "matches": 67
+    },
+    {
+     "venue": "Perth Stadium",
+     "matches": 48
+    },
+    {
+     "venue": "Marvel Stadium, Melbourne",
+     "matches": 44
+    },
+    {
+     "venue": "WACA, Perth",
+     "matches": 35
+    },
+    {
+     "venue": "Sydney Showground Stadium",
+     "matches": 33
+    },
+    {
+     "venue": "Manuka Oval, Canberra",
+     "matches": 29
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "SPD Smith",
+      "count": 4
+     },
+     {
+      "name": "BR McDermott",
+      "count": 3
+     },
+     {
+      "name": "DA Warner",
+      "count": 3
+     },
+     {
+      "name": "DJM Short",
+      "count": 2
+     },
+     {
+      "name": "AT Carey",
+      "count": 2
+     },
+     {
+      "name": "AJ Finch",
+      "count": 2
+     },
+     {
+      "name": "MR Marsh",
+      "count": 2
+     },
+     {
+      "name": "GJ Maxwell",
+      "count": 2
+     },
+     {
+      "name": "MW Short",
+      "count": 2
+     },
+     {
+      "name": "MJ Owen",
+      "count": 2
+     }
+    ],
+    "fifties": [
+     {
+      "name": "CA Lynn",
+      "count": 32
+     },
+     {
+      "name": "SE Marsh",
+      "count": 27
+     },
+     {
+      "name": "AJ Finch",
+      "count": 26
+     },
+     {
+      "name": "DJM Short",
+      "count": 23
+     },
+     {
+      "name": "MP Stoinis",
+      "count": 21
+     },
+     {
+      "name": "GJ Maxwell",
+      "count": 20
+     },
+     {
+      "name": "MS Wade",
+      "count": 19
+     },
+     {
+      "name": "BR McDermott",
+      "count": 18
+     },
+     {
+      "name": "JR Philippe",
+      "count": 18
+     },
+     {
+      "name": "MC Henriques",
+      "count": 17
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "DT Christian",
+      "count": 2
+     },
+     {
+      "name": "PM Siddle",
+      "count": 2
+     },
+     {
+      "name": "BJ Dwarshuis",
+      "count": 2
+     },
+     {
+      "name": "SA Abbott",
+      "count": 1
+     },
+     {
+      "name": "IS Sodhi",
+      "count": 1
+     },
+     {
+      "name": "DJ Bravo",
+      "count": 1
+     },
+     {
+      "name": "AJ Tye",
+      "count": 1
+     },
+     {
+      "name": "B Doggett",
+      "count": 1
+     },
+     {
+      "name": "JK Lalor",
+      "count": 1
+     },
+     {
+      "name": "Haris Rauf",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "AJ Tye",
+      "count": 6
+     },
+     {
+      "name": "DR Sams",
+      "count": 6
+     },
+     {
+      "name": "JA Richardson",
+      "count": 6
+     },
+     {
+      "name": "SA Abbott",
+      "count": 5
+     },
+     {
+      "name": "KW Richardson",
+      "count": 5
+     },
+     {
+      "name": "WA Agar",
+      "count": 4
+     },
+     {
+      "name": "BJ Dwarshuis",
+      "count": 4
+     },
+     {
+      "name": "GS Sandhu",
+      "count": 4
+     },
+     {
+      "name": "MT Steketee",
+      "count": 3
+     },
+     {
+      "name": "NT Ellis",
+      "count": 3
+     }
+    ]
+   }
   },
   "bpl": {
    "label": "Bangladesh Premier League",
@@ -193341,7 +195128,310 @@
      "runs_conceded": 15,
      "economy": 7.5
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Rangpur Riders",
+     "matches": 112,
+     "wins": 64,
+     "losses": 47,
+     "win_pct": 57.14
+    },
+    {
+     "team": "Comilla Victorians",
+     "matches": 90,
+     "wins": 59,
+     "losses": 31,
+     "win_pct": 65.56
+    },
+    {
+     "team": "Fortune Barishal",
+     "matches": 53,
+     "wins": 36,
+     "losses": 17,
+     "win_pct": 67.92
+    },
+    {
+     "team": "Dhaka Dynamites",
+     "matches": 53,
+     "wins": 30,
+     "losses": 23,
+     "win_pct": 56.6
+    },
+    {
+     "team": "Khulna Tigers",
+     "matches": 63,
+     "wins": 29,
+     "losses": 34,
+     "win_pct": 46.03
+    },
+    {
+     "team": "Chattogram Challengers",
+     "matches": 51,
+     "wins": 25,
+     "losses": 26,
+     "win_pct": 49.02
+    },
+    {
+     "team": "Chittagong Kings",
+     "matches": 30,
+     "wins": 17,
+     "losses": 13,
+     "win_pct": 56.67
+    },
+    {
+     "team": "Rajshahi Kings",
+     "matches": 38,
+     "wins": 17,
+     "losses": 21,
+     "win_pct": 44.74
+    },
+    {
+     "team": "Sylhet Strikers",
+     "matches": 38,
+     "wins": 17,
+     "losses": 21,
+     "win_pct": 44.74
+    },
+    {
+     "team": "Khulna Titans",
+     "matches": 37,
+     "wins": 16,
+     "losses": 20,
+     "win_pct": 43.24
+    },
+    {
+     "team": "Chittagong Vikings",
+     "matches": 44,
+     "wins": 16,
+     "losses": 27,
+     "win_pct": 36.36
+    },
+    {
+     "team": "Barisal Bulls",
+     "matches": 25,
+     "wins": 13,
+     "losses": 12,
+     "win_pct": 52.0
+    },
+    {
+     "team": "Dhaka Gladiators",
+     "matches": 17,
+     "wins": 11,
+     "losses": 6,
+     "win_pct": 64.71
+    },
+    {
+     "team": "Rajshahi Royals",
+     "matches": 15,
+     "wins": 10,
+     "losses": 5,
+     "win_pct": 66.67
+    },
+    {
+     "team": "Sylhet Royals",
+     "matches": 15,
+     "wins": 10,
+     "losses": 5,
+     "win_pct": 66.67
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Shere Bangla National Stadium, Mirpur",
+     "matches": 271
+    },
+    {
+     "venue": "Sylhet International Cricket Stadium",
+     "matches": 84
+    },
+    {
+     "venue": "Zahur Ahmed Chowdhury Stadium, Chattogram",
+     "matches": 66
+    },
+    {
+     "venue": "Zahur Ahmed Chowdhury Stadium, Chittagong",
+     "matches": 34
+    },
+    {
+     "venue": "Sheikh Abu Naser Stadium, Khulna",
+     "matches": 7
+    },
+    {
+     "venue": "Chittagong Stadium",
+     "matches": 7
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "CH Gayle",
+      "count": 4
+     },
+     {
+      "name": "Tanzid Hasan",
+      "count": 3
+     },
+     {
+      "name": "J Charles",
+      "count": 2
+     },
+     {
+      "name": "AD Hales",
+      "count": 2
+     },
+     {
+      "name": "E Lewis",
+      "count": 2
+     },
+     {
+      "name": "Tamim Iqbal",
+      "count": 2
+     },
+     {
+      "name": "ADS Fletcher",
+      "count": 2
+     },
+     {
+      "name": "Nazmul Hossain Shanto",
+      "count": 2
+     },
+     {
+      "name": "Usman Khan",
+      "count": 2
+     },
+     {
+      "name": "Towhid Hridoy",
+      "count": 2
+     }
+    ],
+    "fifties": [
+     {
+      "name": "Tamim Iqbal",
+      "count": 30
+     },
+     {
+      "name": "Mushfiqur Rahim",
+      "count": 20
+     },
+     {
+      "name": "Anamul Haque",
+      "count": 14
+     },
+     {
+      "name": "Mahmudullah",
+      "count": 14
+     },
+     {
+      "name": "Liton Das",
+      "count": 14
+     },
+     {
+      "name": "Mohammad Mithun",
+      "count": 12
+     },
+     {
+      "name": "Shakib Al Hasan",
+      "count": 12
+     },
+     {
+      "name": "DJ Malan",
+      "count": 11
+     },
+     {
+      "name": "Imrul Kayes",
+      "count": 11
+     },
+     {
+      "name": "Towhid Hridoy",
+      "count": 11
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "Taskin Ahmed",
+      "count": 2
+     },
+     {
+      "name": "NLTC Perera",
+      "count": 2
+     },
+     {
+      "name": "Faheem Ashraf",
+      "count": 2
+     },
+     {
+      "name": "Abul Hasan",
+      "count": 1
+     },
+     {
+      "name": "Afif Hossain",
+      "count": 1
+     },
+     {
+      "name": "Hasan Ali",
+      "count": 1
+     },
+     {
+      "name": "Shakib Al Hasan",
+      "count": 1
+     },
+     {
+      "name": "Shafiul Islam",
+      "count": 1
+     },
+     {
+      "name": "Nasir Hossain",
+      "count": 1
+     },
+     {
+      "name": "Wahab Riaz",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "Junaid Khan",
+      "count": 4
+     },
+     {
+      "name": "Taskin Ahmed",
+      "count": 4
+     },
+     {
+      "name": "Rubel Hossain",
+      "count": 4
+     },
+     {
+      "name": "Mehedi Hasan Rana",
+      "count": 4
+     },
+     {
+      "name": "Shoriful Islam",
+      "count": 4
+     },
+     {
+      "name": "Khaled Ahmed",
+      "count": 4
+     },
+     {
+      "name": "Shahid Afridi",
+      "count": 3
+     },
+     {
+      "name": "Mahedi Hasan",
+      "count": 3
+     },
+     {
+      "name": "Shakib Al Hasan",
+      "count": 3
+     },
+     {
+      "name": "Mohammad Saifuddin",
+      "count": 3
+     }
+    ]
+   }
   },
   "cpl": {
    "label": "Caribbean Premier League",
@@ -199909,7 +201999,312 @@
      "runs_conceded": 348,
      "economy": 7.3
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Guyana Amazon Warriors",
+     "matches": 157,
+     "wins": 95,
+     "losses": 60,
+     "win_pct": 60.51
+    },
+    {
+     "team": "Trinbago Knight Riders",
+     "matches": 128,
+     "wins": 77,
+     "losses": 47,
+     "win_pct": 60.16
+    },
+    {
+     "team": "Jamaica Tallawahs",
+     "matches": 117,
+     "wins": 58,
+     "losses": 57,
+     "win_pct": 49.57
+    },
+    {
+     "team": "St Kitts and Nevis Patriots",
+     "matches": 120,
+     "wins": 44,
+     "losses": 72,
+     "win_pct": 36.67
+    },
+    {
+     "team": "Barbados Tridents",
+     "matches": 89,
+     "wins": 39,
+     "losses": 49,
+     "win_pct": 43.82
+    },
+    {
+     "team": "St Lucia Kings",
+     "matches": 64,
+     "wins": 32,
+     "losses": 31,
+     "win_pct": 50.0
+    },
+    {
+     "team": "Barbados Royals",
+     "matches": 52,
+     "wins": 23,
+     "losses": 29,
+     "win_pct": 44.23
+    },
+    {
+     "team": "St Lucia Zouks",
+     "matches": 55,
+     "wins": 23,
+     "losses": 30,
+     "win_pct": 41.82
+    },
+    {
+     "team": "Trinidad & Tobago Red Steel",
+     "matches": 30,
+     "wins": 17,
+     "losses": 12,
+     "win_pct": 56.67
+    },
+    {
+     "team": "Antigua and Barbuda Falcons",
+     "matches": 31,
+     "wins": 16,
+     "losses": 15,
+     "win_pct": 51.61
+    },
+    {
+     "team": "Jamaica Kingsmen",
+     "matches": 13,
+     "wins": 6,
+     "losses": 7,
+     "win_pct": 46.15
+    },
+    {
+     "team": "Antigua Hawksbills",
+     "matches": 15,
+     "wins": 3,
+     "losses": 12,
+     "win_pct": 20.0
+    },
+    {
+     "team": "St Lucia Stars",
+     "matches": 19,
+     "wins": 3,
+     "losses": 15,
+     "win_pct": 15.79
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Warner Park, St Kitts",
+     "matches": 96
+    },
+    {
+     "venue": "Providence Stadium, Guyana",
+     "matches": 73
+    },
+    {
+     "venue": "Queen's Park Oval, Port of Spain, Trinidad",
+     "matches": 59
+    },
+    {
+     "venue": "Kensington Oval",
+     "matches": 51
+    },
+    {
+     "venue": "Brian Lara Stadium, Tarouba, Trinidad",
+     "matches": 47
+    },
+    {
+     "venue": "Darren Sammy National Cricket Stadium, Gros Islet, St Lucia",
+     "matches": 43
+    },
+    {
+     "venue": "Sabina Park",
+     "matches": 30
+    },
+    {
+     "venue": "Sir Vivian Richards Stadium, North Sound, Antigua",
+     "matches": 19
+    },
+    {
+     "venue": "Central Broward Regional Park Stadium Turf Ground, Lauderhill",
+     "matches": 13
+    },
+    {
+     "venue": "Beausejour Stadium, Gros Islet, St Lucia",
+     "matches": 9
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "DR Smith",
+      "count": 4
+     },
+     {
+      "name": "SO Hetmyer",
+      "count": 3
+     },
+     {
+      "name": "CH Gayle",
+      "count": 3
+     },
+     {
+      "name": "N Pooran",
+      "count": 3
+     },
+     {
+      "name": "Maaz Sadaqat",
+      "count": 2
+     },
+     {
+      "name": "AD Russell",
+      "count": 2
+     },
+     {
+      "name": "C Munro",
+      "count": 2
+     },
+     {
+      "name": "BA King",
+      "count": 2
+     },
+     {
+      "name": "F du Plessis",
+      "count": 2
+     },
+     {
+      "name": "E Lewis",
+      "count": 2
+     }
+    ],
+    "fifties": [
+     {
+      "name": "J Charles",
+      "count": 24
+     },
+     {
+      "name": "ADS Fletcher",
+      "count": 23
+     },
+     {
+      "name": "C Munro",
+      "count": 19
+     },
+     {
+      "name": "N Pooran",
+      "count": 19
+     },
+     {
+      "name": "LMP Simmons",
+      "count": 19
+     },
+     {
+      "name": "KA Pollard",
+      "count": 17
+     },
+     {
+      "name": "E Lewis",
+      "count": 16
+     },
+     {
+      "name": "SO Hetmyer",
+      "count": 15
+     },
+     {
+      "name": "SD Hope",
+      "count": 15
+     },
+     {
+      "name": "CH Gayle",
+      "count": 13
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "D Wiese",
+      "count": 3
+     },
+     {
+      "name": "Imran Tahir",
+      "count": 2
+     },
+     {
+      "name": "Sohail Tanvir",
+      "count": 1
+     },
+     {
+      "name": "RA Reifer",
+      "count": 1
+     },
+     {
+      "name": "HR Walsh",
+      "count": 1
+     },
+     {
+      "name": "Mohammad Nabi",
+      "count": 1
+     },
+     {
+      "name": "I Udana",
+      "count": 1
+     },
+     {
+      "name": "RRS Cornwall",
+      "count": 1
+     },
+     {
+      "name": "G Motie",
+      "count": 1
+     },
+     {
+      "name": "MW Forde",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "DJ Bravo",
+      "count": 5
+     },
+     {
+      "name": "AS Joseph",
+      "count": 4
+     },
+     {
+      "name": "KA Pollard",
+      "count": 4
+     },
+     {
+      "name": "CJ Green",
+      "count": 4
+     },
+     {
+      "name": "R Rampaul",
+      "count": 4
+     },
+     {
+      "name": "T Shamsi",
+      "count": 3
+     },
+     {
+      "name": "JO Holder",
+      "count": 3
+     },
+     {
+      "name": "Sufiyan Muqeem",
+      "count": 2
+     },
+     {
+      "name": "Shadab Khan",
+      "count": 2
+     },
+     {
+      "name": "KOK Williams",
+      "count": 2
+     }
+    ]
+   }
   },
   "wbbl": {
    "label": "Women's Big Bash League",
@@ -204195,7 +206590,277 @@
      "runs_conceded": 15,
      "economy": 7.5
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Brisbane Heat",
+     "matches": 144,
+     "wins": 81,
+     "losses": 60,
+     "win_pct": 56.25
+    },
+    {
+     "team": "Sydney Sixers",
+     "matches": 138,
+     "wins": 80,
+     "losses": 53,
+     "win_pct": 57.97
+    },
+    {
+     "team": "Perth Scorchers",
+     "matches": 143,
+     "wins": 78,
+     "losses": 59,
+     "win_pct": 54.55
+    },
+    {
+     "team": "Adelaide Strikers",
+     "matches": 141,
+     "wins": 69,
+     "losses": 62,
+     "win_pct": 48.94
+    },
+    {
+     "team": "Sydney Thunder",
+     "matches": 132,
+     "wins": 58,
+     "losses": 64,
+     "win_pct": 43.94
+    },
+    {
+     "team": "Melbourne Renegades",
+     "matches": 135,
+     "wins": 58,
+     "losses": 70,
+     "win_pct": 42.96
+    },
+    {
+     "team": "Melbourne Stars",
+     "matches": 138,
+     "wins": 53,
+     "losses": 76,
+     "win_pct": 38.41
+    },
+    {
+     "team": "Hobart Hurricanes",
+     "matches": 133,
+     "wins": 47,
+     "losses": 80,
+     "win_pct": 35.34
+    }
+   ],
+   "venues": [
+    {
+     "venue": "North Sydney Oval",
+     "matches": 64
+    },
+    {
+     "venue": "Junction Oval, Melbourne",
+     "matches": 57
+    },
+    {
+     "venue": "Bellerive Oval, Hobart",
+     "matches": 49
+    },
+    {
+     "venue": "WACA, Perth",
+     "matches": 44
+    },
+    {
+     "venue": "Allan Border Field, Brisbane",
+     "matches": 38
+    },
+    {
+     "venue": "Karen Rolton Oval, Adelaide",
+     "matches": 36
+    },
+    {
+     "venue": "Drummoyne Oval, Sydney",
+     "matches": 35
+    },
+    {
+     "venue": "Adelaide Oval",
+     "matches": 28
+    },
+    {
+     "venue": "Great Barrier Reef Arena, Mackay",
+     "matches": 20
+    },
+    {
+     "venue": "Sydney Showground Stadium",
+     "matches": 18
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "L Lee",
+      "count": 5
+     },
+     {
+      "name": "AJ Healy",
+      "count": 4
+     },
+     {
+      "name": "BL Mooney",
+      "count": 4
+     },
+     {
+      "name": "EA Perry",
+      "count": 3
+     },
+     {
+      "name": "GM Harris",
+      "count": 3
+     },
+     {
+      "name": "SFM Devine",
+      "count": 3
+     },
+     {
+      "name": "A Gardner",
+      "count": 2
+     },
+     {
+      "name": "MM Lanning",
+      "count": 2
+     },
+     {
+      "name": "RH Priest",
+      "count": 1
+     },
+     {
+      "name": "S Mandhana",
+      "count": 1
+     }
+    ],
+    "fifties": [
+     {
+      "name": "BL Mooney",
+      "count": 42
+     },
+     {
+      "name": "MM Lanning",
+      "count": 32
+     },
+     {
+      "name": "EA Perry",
+      "count": 32
+     },
+     {
+      "name": "SFM Devine",
+      "count": 22
+     },
+     {
+      "name": "EJ Villani",
+      "count": 21
+     },
+     {
+      "name": "G Redmayne",
+      "count": 20
+     },
+     {
+      "name": "M du Preez",
+      "count": 17
+     },
+     {
+      "name": "L Lee",
+      "count": 15
+     },
+     {
+      "name": "L Wolvaardt",
+      "count": 15
+     },
+     {
+      "name": "GM Harris",
+      "count": 15
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "A Wellington",
+      "count": 2
+     },
+     {
+      "name": "HK Matthews",
+      "count": 1
+     },
+     {
+      "name": "AE Satterthwaite",
+      "count": 1
+     },
+     {
+      "name": "SFM Devine",
+      "count": 1
+     },
+     {
+      "name": "LG Smith",
+      "count": 1
+     },
+     {
+      "name": "ML Schutt",
+      "count": 1
+     },
+     {
+      "name": "EA Perry",
+      "count": 1
+     },
+     {
+      "name": "S Day",
+      "count": 1
+     },
+     {
+      "name": "HJ Darlington",
+      "count": 1
+     },
+     {
+      "name": "A King",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "JL Jonassen",
+      "count": 7
+     },
+     {
+      "name": "A Gardner",
+      "count": 7
+     },
+     {
+      "name": "S Molineux",
+      "count": 6
+     },
+     {
+      "name": "S Day",
+      "count": 5
+     },
+     {
+      "name": "NM Hancock",
+      "count": 4
+     },
+     {
+      "name": "S Glenn",
+      "count": 4
+     },
+     {
+      "name": "SFM Devine",
+      "count": 3
+     },
+     {
+      "name": "SE Aley",
+      "count": 3
+     },
+     {
+      "name": "A Sutherland",
+      "count": 3
+     },
+     {
+      "name": "M Strano",
+      "count": 3
+     }
+    ]
+   }
   },
   "t20blast": {
    "label": "T20 Blast",
@@ -218001,7 +220666,326 @@
      "runs_conceded": 414,
      "economy": 8.28
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Somerset",
+     "matches": 183,
+     "wins": 107,
+     "losses": 75,
+     "win_pct": 58.47
+    },
+    {
+     "team": "Lancashire",
+     "matches": 177,
+     "wins": 104,
+     "losses": 67,
+     "win_pct": 58.76
+    },
+    {
+     "team": "Nottinghamshire",
+     "matches": 178,
+     "wins": 103,
+     "losses": 67,
+     "win_pct": 57.87
+    },
+    {
+     "team": "Surrey",
+     "matches": 181,
+     "wins": 103,
+     "losses": 68,
+     "win_pct": 56.91
+    },
+    {
+     "team": "Hampshire",
+     "matches": 184,
+     "wins": 92,
+     "losses": 86,
+     "win_pct": 50.0
+    },
+    {
+     "team": "Gloucestershire",
+     "matches": 172,
+     "wins": 88,
+     "losses": 76,
+     "win_pct": 51.16
+    },
+    {
+     "team": "Northamptonshire",
+     "matches": 175,
+     "wins": 85,
+     "losses": 82,
+     "win_pct": 48.57
+    },
+    {
+     "team": "Kent",
+     "matches": 177,
+     "wins": 83,
+     "losses": 87,
+     "win_pct": 46.89
+    },
+    {
+     "team": "Essex",
+     "matches": 176,
+     "wins": 82,
+     "losses": 85,
+     "win_pct": 46.59
+    },
+    {
+     "team": "Worcestershire",
+     "matches": 173,
+     "wins": 80,
+     "losses": 90,
+     "win_pct": 46.24
+    },
+    {
+     "team": "Sussex",
+     "matches": 174,
+     "wins": 80,
+     "losses": 81,
+     "win_pct": 45.98
+    },
+    {
+     "team": "Yorkshire",
+     "matches": 165,
+     "wins": 78,
+     "losses": 81,
+     "win_pct": 47.27
+    },
+    {
+     "team": "Glamorgan",
+     "matches": 167,
+     "wins": 72,
+     "losses": 85,
+     "win_pct": 43.11
+    },
+    {
+     "team": "Durham",
+     "matches": 172,
+     "wins": 71,
+     "losses": 93,
+     "win_pct": 41.28
+    },
+    {
+     "team": "Leicestershire",
+     "matches": 169,
+     "wins": 64,
+     "losses": 95,
+     "win_pct": 37.87
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Edgbaston",
+     "matches": 128
+    },
+    {
+     "venue": "The Oval",
+     "matches": 93
+    },
+    {
+     "venue": "Trent Bridge",
+     "matches": 93
+    },
+    {
+     "venue": "Riverside Ground, Chester-le-Street",
+     "matches": 88
+    },
+    {
+     "venue": "The County Ground, Taunton",
+     "matches": 86
+    },
+    {
+     "venue": "Headingley",
+     "matches": 84
+    },
+    {
+     "venue": "County Ground, Northampton",
+     "matches": 84
+    },
+    {
+     "venue": "The Rose Bowl, Southampton",
+     "matches": 84
+    },
+    {
+     "venue": "Sophia Gardens, Cardiff",
+     "matches": 83
+    },
+    {
+     "venue": "The County Ground, Hove",
+     "matches": 83
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "M Klinger",
+      "count": 6
+     },
+     {
+      "name": "JM Vince",
+      "count": 6
+     },
+     {
+      "name": "CA Lynn",
+      "count": 6
+     },
+     {
+      "name": "LJ Wright",
+      "count": 4
+     },
+     {
+      "name": "JL Denly",
+      "count": 4
+     },
+     {
+      "name": "AJ Finch",
+      "count": 4
+     },
+     {
+      "name": "JJ Roy",
+      "count": 4
+     },
+     {
+      "name": "CA Ingram",
+      "count": 3
+     },
+     {
+      "name": "JM Clarke",
+      "count": 3
+     },
+     {
+      "name": "MM Ali",
+      "count": 3
+     }
+    ],
+    "fifties": [
+     {
+      "name": "JM Vince",
+      "count": 41
+     },
+     {
+      "name": "DJ Bell-Drummond",
+      "count": 36
+     },
+     {
+      "name": "SR Hain",
+      "count": 35
+     },
+     {
+      "name": "JJ Roy",
+      "count": 31
+     },
+     {
+      "name": "WL Madsen",
+      "count": 30
+     },
+     {
+      "name": "A Lyth",
+      "count": 29
+     },
+     {
+      "name": "T Kohler-Cadmore",
+      "count": 29
+     },
+     {
+      "name": "SA Northeast",
+      "count": 26
+     },
+     {
+      "name": "WG Jacks",
+      "count": 25
+     },
+     {
+      "name": "AD Hales",
+      "count": 24
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "MG Hogan",
+      "count": 2
+     },
+     {
+      "name": "LJ Fletcher",
+      "count": 2
+     },
+     {
+      "name": "TMJ Smith",
+      "count": 2
+     },
+     {
+      "name": "SM Curran",
+      "count": 2
+     },
+     {
+      "name": "BGF Green",
+      "count": 2
+     },
+     {
+      "name": "BA Raine",
+      "count": 2
+     },
+     {
+      "name": "N McAndrew",
+      "count": 2
+     },
+     {
+      "name": "S Baker",
+      "count": 2
+     },
+     {
+      "name": "CJ McKay",
+      "count": 1
+     },
+     {
+      "name": "TG Helm",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "BGF Green",
+      "count": 5
+     },
+     {
+      "name": "SW Currie",
+      "count": 5
+     },
+     {
+      "name": "TS Mills",
+      "count": 5
+     },
+     {
+      "name": "NA Sowter",
+      "count": 4
+     },
+     {
+      "name": "MW Parkinson",
+      "count": 4
+     },
+     {
+      "name": "SM Curran",
+      "count": 4
+     },
+     {
+      "name": "Imran Tahir",
+      "count": 4
+     },
+     {
+      "name": "BW Sanderson",
+      "count": 4
+     },
+     {
+      "name": "SR Harmer",
+      "count": 4
+     },
+     {
+      "name": "GHS Garton",
+      "count": 4
+     }
+    ]
+   }
   },
   "hundred": {
    "label": "The Hundred",
@@ -224891,7 +227875,270 @@
      "runs_conceded": 147,
      "economy": 10.38
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Southern Brave",
+     "matches": 105,
+     "wins": 61,
+     "losses": 39,
+     "win_pct": 58.1
+    },
+    {
+     "team": "Trent Rockets",
+     "matches": 98,
+     "wins": 56,
+     "losses": 41,
+     "win_pct": 57.14
+    },
+    {
+     "team": "Oval Invincibles",
+     "matches": 82,
+     "wins": 51,
+     "losses": 29,
+     "win_pct": 62.2
+    },
+    {
+     "team": "Northern Superchargers",
+     "matches": 80,
+     "wins": 42,
+     "losses": 33,
+     "win_pct": 52.5
+    },
+    {
+     "team": "Birmingham Phoenix",
+     "matches": 94,
+     "wins": 37,
+     "losses": 54,
+     "win_pct": 39.36
+    },
+    {
+     "team": "London Spirit",
+     "matches": 95,
+     "wins": 36,
+     "losses": 55,
+     "win_pct": 37.89
+    },
+    {
+     "team": "Welsh Fire",
+     "matches": 94,
+     "wins": 33,
+     "losses": 57,
+     "win_pct": 35.11
+    },
+    {
+     "team": "Manchester Originals",
+     "matches": 78,
+     "wins": 31,
+     "losses": 44,
+     "win_pct": 39.74
+    },
+    {
+     "team": "Manchester Super Giants",
+     "matches": 17,
+     "wins": 11,
+     "losses": 6,
+     "win_pct": 64.71
+    },
+    {
+     "team": "Sunrisers Leeds",
+     "matches": 19,
+     "wins": 11,
+     "losses": 8,
+     "win_pct": 57.89
+    },
+    {
+     "team": "MI London",
+     "matches": 16,
+     "wins": 6,
+     "losses": 9,
+     "win_pct": 37.5
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Lord's",
+     "matches": 57
+    },
+    {
+     "venue": "The Oval",
+     "matches": 56
+    },
+    {
+     "venue": "The Rose Bowl, Southampton",
+     "matches": 49
+    },
+    {
+     "venue": "Trent Bridge",
+     "matches": 47
+    },
+    {
+     "venue": "Headingley",
+     "matches": 47
+    },
+    {
+     "venue": "Edgbaston",
+     "matches": 45
+    },
+    {
+     "venue": "Sophia Gardens, Cardiff",
+     "matches": 45
+    },
+    {
+     "venue": "Old Trafford",
+     "matches": 43
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "WCF Smeed",
+      "count": 1
+     },
+     {
+      "name": "WG Jacks",
+      "count": 1
+     },
+     {
+      "name": "TT Beaumont",
+      "count": 1
+     },
+     {
+      "name": "HC Brook",
+      "count": 1
+     },
+     {
+      "name": "D Perrin",
+      "count": 1
+     }
+    ],
+    "fifties": [
+     {
+      "name": "JC Buttler",
+      "count": 12
+     },
+     {
+      "name": "DN Wyatt",
+      "count": 10
+     },
+     {
+      "name": "SIR Dunkley",
+      "count": 10
+     },
+     {
+      "name": "DJ Malan",
+      "count": 9
+     },
+     {
+      "name": "JM Vince",
+      "count": 9
+     },
+     {
+      "name": "BM Duckett",
+      "count": 8
+     },
+     {
+      "name": "LS Livingstone",
+      "count": 8
+     },
+     {
+      "name": "WG Jacks",
+      "count": 8
+     },
+     {
+      "name": "NR Sciver-Brunt",
+      "count": 8
+     },
+     {
+      "name": "JM Clarke",
+      "count": 7
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "M de Lange",
+      "count": 1
+     },
+     {
+      "name": "Imran Tahir",
+      "count": 1
+     },
+     {
+      "name": "HJH Brookes",
+      "count": 1
+     },
+     {
+      "name": "J Little",
+      "count": 1
+     },
+     {
+      "name": "FMK Morris",
+      "count": 1
+     },
+     {
+      "name": "CG Harrison",
+      "count": 1
+     },
+     {
+      "name": "SM Curran",
+      "count": 1
+     },
+     {
+      "name": "TG Southee",
+      "count": 1
+     },
+     {
+      "name": "KE Bryce",
+      "count": 1
+     },
+     {
+      "name": "Rashid Khan",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "M Kapp",
+      "count": 3
+     },
+     {
+      "name": "LK Bell",
+      "count": 3
+     },
+     {
+      "name": "SA Abbott",
+      "count": 3
+     },
+     {
+      "name": "A Wellington",
+      "count": 2
+     },
+     {
+      "name": "R MacDonald-Gay",
+      "count": 2
+     },
+     {
+      "name": "TS Mills",
+      "count": 2
+     },
+     {
+      "name": "TK Curran",
+      "count": 2
+     },
+     {
+      "name": "HK Matthews",
+      "count": 2
+     },
+     {
+      "name": "Qais Ahmad",
+      "count": 1
+     },
+     {
+      "name": "MW Parkinson",
+      "count": 1
+     }
+    ]
+   }
   },
   "sa20": {
    "label": "SA20",
@@ -228155,7 +231402,231 @@
      "runs_conceded": 30,
      "economy": 15.0
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Sunrisers Eastern Cape",
+     "matches": 47,
+     "wins": 29,
+     "losses": 17,
+     "win_pct": 61.7
+    },
+    {
+     "team": "Paarl Royals",
+     "matches": 46,
+     "wins": 22,
+     "losses": 22,
+     "win_pct": 47.83
+    },
+    {
+     "team": "Pretoria Capitals",
+     "matches": 42,
+     "wins": 19,
+     "losses": 21,
+     "win_pct": 45.24
+    },
+    {
+     "team": "MI Cape Town",
+     "matches": 42,
+     "wins": 18,
+     "losses": 22,
+     "win_pct": 42.86
+    },
+    {
+     "team": "Durban's Super Giants",
+     "matches": 40,
+     "wins": 17,
+     "losses": 19,
+     "win_pct": 42.5
+    },
+    {
+     "team": "Joburg Super Kings",
+     "matches": 43,
+     "wins": 17,
+     "losses": 21,
+     "win_pct": 39.53
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Wanderers Stadium, Johannesburg",
+     "matches": 25
+    },
+    {
+     "venue": "Newlands, Cape Town",
+     "matches": 23
+    },
+    {
+     "venue": "SuperSport Park, Centurion",
+     "matches": 22
+    },
+    {
+     "venue": "Kingsmead, Durban",
+     "matches": 20
+    },
+    {
+     "venue": "St George's Park, Gqeberha",
+     "matches": 20
+    },
+    {
+     "venue": "Boland Park, Paarl",
+     "matches": 20
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "AK Markram",
+      "count": 2
+     },
+     {
+      "name": "RD Rickelton",
+      "count": 2
+     },
+     {
+      "name": "F du Plessis",
+      "count": 1
+     },
+     {
+      "name": "H Klaasen",
+      "count": 1
+     },
+     {
+      "name": "HE van der Dussen",
+      "count": 1
+     },
+     {
+      "name": "J Hermann",
+      "count": 1
+     },
+     {
+      "name": "WG Jacks",
+      "count": 1
+     },
+     {
+      "name": "K Verreynne",
+      "count": 1
+     },
+     {
+      "name": "SD Hope",
+      "count": 1
+     },
+     {
+      "name": "D Brevis",
+      "count": 1
+     }
+    ],
+    "fifties": [
+     {
+      "name": "Q de Kock",
+      "count": 9
+     },
+     {
+      "name": "H Klaasen",
+      "count": 9
+     },
+     {
+      "name": "JC Buttler",
+      "count": 8
+     },
+     {
+      "name": "RD Rickelton",
+      "count": 8
+     },
+     {
+      "name": "F du Plessis",
+      "count": 7
+     },
+     {
+      "name": "D Brevis",
+      "count": 6
+     },
+     {
+      "name": "WG Jacks",
+      "count": 6
+     },
+     {
+      "name": "AK Markram",
+      "count": 6
+     },
+     {
+      "name": "JL du Plooy",
+      "count": 6
+     },
+     {
+      "name": "RR Hendricks",
+      "count": 6
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "RE van der Merwe",
+      "count": 1
+     },
+     {
+      "name": "Noor Ahmad",
+      "count": 1
+     },
+     {
+      "name": "CJ Dala",
+      "count": 1
+     },
+     {
+      "name": "M Jansen",
+      "count": 1
+     },
+     {
+      "name": "D Potgieter",
+      "count": 1
+     },
+     {
+      "name": "OEG Baartman",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "OEG Baartman",
+      "count": 3
+     },
+     {
+      "name": "AM Phangiso",
+      "count": 2
+     },
+     {
+      "name": "LB Williams",
+      "count": 2
+     },
+     {
+      "name": "M Jansen",
+      "count": 2
+     },
+     {
+      "name": "GC Viljoen",
+      "count": 2
+     },
+     {
+      "name": "C Bosch",
+      "count": 2
+     },
+     {
+      "name": "OP Stone",
+      "count": 1
+     },
+     {
+      "name": "E Jones",
+      "count": 1
+     },
+     {
+      "name": "G Coetzee",
+      "count": 1
+     },
+     {
+      "name": "RE van der Merwe",
+      "count": 1
+     }
+    ]
+   }
   },
   "wpl": {
    "label": "Women's Premier League",
@@ -230299,7 +233770,203 @@
      "runs_conceded": 0,
      "economy": null
     }
-   ]
+   ],
+   "teams": [
+    {
+     "team": "Mumbai Indians",
+     "matches": 37,
+     "wins": 23,
+     "losses": 14,
+     "win_pct": 62.16
+    },
+    {
+     "team": "Delhi Capitals",
+     "matches": 37,
+     "wins": 22,
+     "losses": 15,
+     "win_pct": 59.46
+    },
+    {
+     "team": "Gujarat Giants",
+     "matches": 34,
+     "wins": 13,
+     "losses": 21,
+     "win_pct": 38.24
+    },
+    {
+     "team": "UP Warriorz",
+     "matches": 33,
+     "wins": 11,
+     "losses": 21,
+     "win_pct": 33.33
+    },
+    {
+     "team": "Royal Challengers Bengaluru",
+     "matches": 17,
+     "wins": 10,
+     "losses": 6,
+     "win_pct": 58.82
+    },
+    {
+     "team": "Royal Challengers Bangalore",
+     "matches": 18,
+     "wins": 8,
+     "losses": 10,
+     "win_pct": 44.44
+    }
+   ],
+   "venues": [
+    {
+     "venue": "Dr DY Patil Sports Academy, Navi Mumbai",
+     "matches": 22
+    },
+    {
+     "venue": "M Chinnaswamy Stadium, Bengaluru",
+     "matches": 19
+    },
+    {
+     "venue": "Kotambi Stadium, Vadodara",
+     "matches": 17
+    },
+    {
+     "venue": "Brabourne Stadium, Mumbai",
+     "matches": 15
+    },
+    {
+     "venue": "Arun Jaitley Stadium",
+     "matches": 11
+    },
+    {
+     "venue": "Bharat Ratna Shri Atal Bihari Vajpayee Ekana Cricket Stadium, Lucknow",
+     "matches": 4
+    }
+   ],
+   "milestones": {
+    "centuries": [
+     {
+      "name": "NR Sciver-Brunt",
+      "count": 1
+     }
+    ],
+    "fifties": [
+     {
+      "name": "H Kaur",
+      "count": 11
+     },
+     {
+      "name": "MM Lanning",
+      "count": 11
+     },
+     {
+      "name": "NR Sciver-Brunt",
+      "count": 11
+     },
+     {
+      "name": "EA Perry",
+      "count": 8
+     },
+     {
+      "name": "Shafali Verma",
+      "count": 7
+     },
+     {
+      "name": "A Gardner",
+      "count": 7
+     },
+     {
+      "name": "S Mandhana",
+      "count": 7
+     },
+     {
+      "name": "BL Mooney",
+      "count": 7
+     },
+     {
+      "name": "HK Matthews",
+      "count": 6
+     },
+     {
+      "name": "GM Harris",
+      "count": 5
+     }
+    ],
+    "five_wicket_hauls": [
+     {
+      "name": "TG Norris",
+      "count": 1
+     },
+     {
+      "name": "KJ Garth",
+      "count": 1
+     },
+     {
+      "name": "M Kapp",
+      "count": 1
+     },
+     {
+      "name": "S Asha",
+      "count": 1
+     },
+     {
+      "name": "EA Perry",
+      "count": 1
+     },
+     {
+      "name": "AC Kerr",
+      "count": 1
+     },
+     {
+      "name": "NSS Sharma",
+      "count": 1
+     },
+     {
+      "name": "SR Patil",
+      "count": 1
+     }
+    ],
+    "four_wicket_hauls": [
+     {
+      "name": "SR Patil",
+      "count": 2
+     },
+     {
+      "name": "N de Klerk",
+      "count": 2
+     },
+     {
+      "name": "S Ishaque",
+      "count": 1
+     },
+     {
+      "name": "S Ecclestone",
+      "count": 1
+     },
+     {
+      "name": "IECM Wong",
+      "count": 1
+     },
+     {
+      "name": "AC Kerr",
+      "count": 1
+     },
+     {
+      "name": "RP Yadav",
+      "count": 1
+     },
+     {
+      "name": "Meghna Singh",
+      "count": 1
+     },
+     {
+      "name": "DB Sharma",
+      "count": 1
+     },
+     {
+      "name": "JL Jonassen",
+      "count": 1
+     }
+    ]
+   }
   }
  }
 }
